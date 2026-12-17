@@ -1,4 +1,4 @@
-AXIOM 0.2.2 für Windows – Soundeffekte mit elevenlabs.io
+AXIOM 0.2.3 für Windows – Soundeffekte mit elevenlabs.io
 ========================================================
 
 Bedingungen für die private Nutzung
@@ -33,6 +33,8 @@ Tripo Studio. Die Waldobjekte wurden in Blender prozedural erzeugt.
 
 Mit OpenAI ImageGen entstanden die Völkerbilder, die Porträts von Helden
 und Truppen sowie die Menühintergründe und die Schiefertextur.
+Eigene Materialien berechnen die Steinplatten, die Strömung und die
+Lichtstufen auf den Figuren direkt im Spiel.
 Wappen, Wortmarke, Verzierungen und Symbole für Fähigkeiten und Ausbau
 basieren auf eigenen Vektorzeichnungen für AXIOM.
 Die Klänge entstanden mit ElevenLabs (https://elevenlabs.io) und wurden mit FFmpeg
