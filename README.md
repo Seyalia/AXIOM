@@ -1,10 +1,12 @@
-# AXIOM · 0.2.3
+# AXIOM · 0.2.4
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Sobald ihr beide verbunden seid, wählst du einen von drei Helden. Stelle deine Armee im Spiel aus 21 Einheitentypen deines Volkes zusammen. Sie zieht mit jeder Welle zum gegnerischen Tor. Für das private 1v1 und das Training gegen einen Bot brauchst du Internet. Der Gastgeber muss seinen Launcher während der Partie geöffnet lassen.
 
-**Neu in 0.2.3** sind die stilisierte Arena und der Tuschestil der Kämpfer. AXIOM zeichnet die 3D-Szene standardmäßig in nativer Auflösung. Unter **Einstellungen → 3D-Auflösung** kannst du mit **100 % · Nativ** die Auflösung deines Bildschirms nutzen oder für mehr Bilder pro Sekunde auf 90, 80 oder 67 % wechseln. Die Oberfläche bleibt in voller Auflösung. Der bisherige Launcher 0.2.1 lädt das Spielupdate beim Start automatisch.
+**Neu in 0.2.4** · Wer kämpft, hält seine Position. Nachrückende Truppen laufen um die Front herum oder warten auf eine Lücke. Das Spiel gleicht unregelmäßige Abstände zwischen Positionsmeldungen aus. Zeige auf ein Truppenporträt, um den Bonus, den Preis und die Wartezeit direkt über der Einheit zu sehen.
+
+**Bildqualität** · AXIOM zeichnet die 3D-Szene standardmäßig in nativer Auflösung. Unter **Einstellungen → 3D-Auflösung** kannst du mit **100 % · Nativ** die Auflösung deines Bildschirms nutzen oder für mehr Bilder pro Sekunde auf 90, 80 oder 67 % wechseln. Die Oberfläche bleibt in voller Auflösung. Der bisherige Launcher 0.2.1 lädt das Spielupdate beim Start automatisch.
 
 **Ausbau und Kamera** · Zu Beginn kannst du aus sieben Arten von Stammtruppen wählen. Öffne mit **U** den Ausbau und kaufe Stufe II für 150 Gold. Damit kannst du sieben Spezialisten anwerben. Stufe III schaltet für weitere 260 Gold die sieben Eliteeinheiten frei. Die Stufen gelten bis zum Ende der Partie. Über **Tab** kannst du dir auch gesperrte Gruppen ansehen.
 
@@ -43,7 +45,7 @@ Für die Mondwacht kämpfen Lyra, Orin und Vaela, für den Glutbund Brann, Kora 
 | **Tab** | Zwischen Stammtruppen, Spezialisten und Elite wechseln |
 | **1–7** | In der angezeigten Gruppe einen Trupp kaufen |
 | **A** | Armee aufstellen, Einheiten verschieben oder verkaufen |
-| **U** | Goldmine, Angriff oder Rüstung ausbauen |
+| **U** | Truppenstufe, Goldmine, Angriff oder Rüstung ausbauen |
 | **H**, dann **1–4** | Eine Fähigkeit erlernen oder verbessern |
 | **F3** | FPS und mittlere Bildzeit ein- oder ausblenden |
 | **F** | Zum letzten Treffer oder zur Spitze der eigenen Armee springen |
