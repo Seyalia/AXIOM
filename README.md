@@ -1,10 +1,12 @@
-# AXIOM · 0.2.1
+# AXIOM · 0.2.2
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Sobald ihr beide verbunden seid, wählst du einen von drei Helden. Stelle deine Armee im Spiel aus 21 Einheitentypen deines Volkes zusammen. Sie zieht mit jeder Welle zum gegnerischen Tor. Für das private 1v1 und das Training gegen einen Bot brauchst du Internet. Der Gastgeber muss seinen Launcher während der Partie geöffnet lassen.
 
-**Neu in 0.2.1** sind die Tuscheillustrationen in Spiel und Launcher sowie die kompakte Kampfanzeige. Die Uhr oben zählt bis zur nächsten Welle. Klicke oben links auf dein Heldenporträt, um Punkte zu verteilen. Unten siehst du die Preise für sieben Truppentypen. Zeige auf ein Porträt, um die Wirkung und die Anzahl pro Kauf zu sehen. Wer 0.2.0 spielt, bekommt das Update über den bisherigen Launcher.
+**Neu in 0.2.2** lädt AXIOM die Bilder für die Heldenwahl und den Kampfbericht frühzeitig im Hintergrund. Der bisherige Launcher 0.2.1 lädt das Spielupdate beim Start automatisch.
+
+**Seit 0.2.1** teilen sich Spiel und Launcher die neuen Tuscheillustrationen. Die Kampfanzeige lässt mehr Platz für das Gefecht. Die Uhr oben zählt bis zur nächsten Welle. Klicke oben links auf dein Heldenporträt, um Punkte zu verteilen. Unten siehst du die Preise für sieben Truppentypen. Zeige auf ein Porträt, um die Wirkung und die Anzahl pro Kauf zu sehen. Mit dem Launcher 0.2.0 wählst du zuerst **Aktualisieren**.
 
 **Du kommst von Version 0.1.0?** Schließe den bisherigen Launcher und lade die neue EXE einmal über den Link oben herunter. Starte AXIOM künftig über diese Datei. Deine bisherige Freigabe gilt auf demselben PC im selben Windows-Konto weiter.
 
