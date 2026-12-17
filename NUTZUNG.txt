@@ -1,0 +1,43 @@
+Falkenwacht für Windows – Soundeffekte mit elevenlabs.io
+========================================================
+
+Bedingungen für die private Nutzung
+
+Du darfst diese kostenlose Version von Falkenwacht auf deinen Windows-PCs
+installieren und privat spielen. Für das Online-Duell brauchst du eine
+Internetverbindung.
+
+Die von Epic Games lizenzierte Technologie, einschließlich der Unreal Engine,
+darfst du nur als untrennbaren Teil des kompilierten Spiels und in dem
+Umfang verwenden, den du zum Spielen brauchst. Diese Erlaubnis
+umfasst keine Übernahme der Technologie in eigene Produkte, Dienste oder
+andere Projekte.
+
+Für diese lizenzierte Technologie sind sämtliche Zusicherungen, Garantien,
+Gewährleistungen, ausdrücklichen oder stillschweigenden Bedingungen und
+Haftungsansprüche ausgeschlossen, soweit gesetzlich zulässig. Unberührt
+bleiben insbesondere die Haftung für Vorsatz und grobe Fahrlässigkeit, für
+Schäden an Leben, Körper oder Gesundheit und die zwingende gesetzliche
+Produkthaftung.
+
+Für die enthaltenen Komponenten Dritter gelten deren jeweilige Lizenzen.
+Die zugehörigen Lizenztexte und Urheberhinweise stehen in NOTICES.txt.
+Rechte aus diesen Lizenzen bleiben unberührt.
+
+
+Mitwirkende und Werkzeuge
+
+Die Figuren und Gebäude entstanden mit Tripo Studio. Die Modelle wurden
+in Blender bearbeitet und animiert. Teile der Wachbewegungen stammen aus
+Tripo Studio. Die Waldobjekte wurden in Blender prozedural erzeugt.
+
+Die Banner, Truppenporträts, Schiefertextur und Menügrafiken entstanden
+für Falkenwacht mit OpenAI ImageGen. Die Klänge wurden mit ElevenLabs
+(https://elevenlabs.io) erzeugt und mit FFmpeg lokal gemischt.
+
+Für die Grafikeffekte kommen unter anderem Niagara-Systeme aus den
+Unreal-Engine-Vorlagen Third Person und Top Down zum Einsatz.
+
+Falkenwacht uses Unreal® Engine. Unreal® is a trademark or registered
+trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
