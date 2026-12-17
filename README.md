@@ -1,8 +1,10 @@
-# AXIOM · 0.2.0
+# AXIOM · 0.2.1
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Sobald ihr beide verbunden seid, wählst du einen von drei Helden. Stelle deine Armee im Spiel aus 21 Einheitentypen deines Volkes zusammen. Sie zieht mit jeder Welle zum gegnerischen Tor. Für das private 1v1 und das Training gegen einen Bot brauchst du Internet. Der Gastgeber muss seinen Launcher während der Partie geöffnet lassen.
+
+**Neu in 0.2.1** sind die Tuscheillustrationen in Spiel und Launcher sowie die kompakte Kampfanzeige. Die Uhr oben zählt bis zur nächsten Welle. Klicke oben links auf dein Heldenporträt, um Punkte zu verteilen. Unten siehst du die Preise für sieben Truppentypen. Zeige auf ein Porträt, um die Wirkung und die Anzahl pro Kauf zu sehen. Wer 0.2.0 spielt, bekommt das Update über den bisherigen Launcher.
 
 **Du kommst von Version 0.1.0?** Schließe den bisherigen Launcher und lade die neue EXE einmal über den Link oben herunter. Starte AXIOM künftig über diese Datei. Deine bisherige Freigabe gilt auf demselben PC im selben Windows-Konto weiter.
 
@@ -22,7 +24,7 @@ Windows merkt sich die Freigabe für dein Konto. Ist die Zeit abgelaufen, klicke
 
 **Zu zweit** klickt ihr beide auf **Spielen**, wählt euer Wunschvolk und klickt auf **Duell suchen** oder drückt **Enter**. Habt ihr dasselbe Volk gewählt, bekommt der zweite Spieler automatisch das andere Volk. **Esc** oder **Suche abbrechen** beendet die Suche.
 
-**Allein gegen den Bot** spielst du über **Training starten**. Du hast unbegrenzt Zeit für die Heldenwahl. Erst wenn du einen Trupp kaufst oder etwas ausbaust, läuft die Uhr.
+**Allein gegen den Bot** spielst du über **Training**. Du hast unbegrenzt Zeit für die Heldenwahl. Erst wenn du einen Trupp kaufst oder etwas ausbaust, läuft die Uhr.
 
 ## Helden und Armee
 
@@ -37,6 +39,7 @@ Für die Mondwacht kämpfen Lyra, Orin und Vaela, für den Glutbund Brann, Kora 
 | **A** | Armee aufstellen, Einheiten verschieben oder verkaufen |
 | **U** | Goldmine, Angriff oder Rüstung ausbauen |
 | **H**, dann **1–4** | Eine Fähigkeit erlernen oder verbessern |
+| **F3** | FPS und mittlere Bildzeit ein- oder ausblenden |
 | **F** | Zum letzten Treffer oder zur Spitze der eigenen Armee springen |
 | **Leertaste** | Zur Kartenmitte springen |
 | **Esc** | Ein Fenster schließen oder im Kampf die Rückfrage zum Aufgeben öffnen |
