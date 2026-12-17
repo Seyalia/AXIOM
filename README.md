@@ -1,10 +1,19 @@
-# AXIOM · 0.2.4
+# AXIOM · 0.2.5
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Sobald ihr beide verbunden seid, wählst du einen von drei Helden. Stelle deine Armee im Spiel aus 21 Einheitentypen deines Volkes zusammen. Sie zieht mit jeder Welle zum gegnerischen Tor. Für das private 1v1 und das Training gegen einen Bot brauchst du Internet. Der Gastgeber muss seinen Launcher während der Partie geöffnet lassen.
 
-**Neu in 0.2.4** · Wer kämpft, hält seine Position. Nachrückende Truppen laufen um die Front herum oder warten auf eine Lücke. Das Spiel gleicht unregelmäßige Abstände zwischen Positionsmeldungen aus. Zeige auf ein Truppenporträt, um den Bonus, den Preis und die Wartezeit direkt über der Einheit zu sehen.
+**Neu in 0.2.5** · Mit **3** kaufst du je nach Truppenstufe Schützen oder Magier. Unter **Stamm** bleiben die Schützen im Angebot. Im **Ausbau [U]** trainierst du vorhandene und künftige Schützen mit **Doppelschuss** und danach **Panzerbrecher**. **Schildwall** schützt deine Wachen vor Geschossen.
+
+| Gruppe | Mondwacht | Glutbund |
+| --- | --- | --- |
+| Spezialisten · 105 Gold | Frostseher bremsen ein Ziel | Glutrufer treffen mit Feuer bis zu drei Gegner |
+| Elite · 145 Gold | Sturmorakel lassen Blitze überspringen | Rissformer schwächen bis zu vier Gegner |
+
+Alle sechs Helden haben mehr Lebenspunkte und stärkere Angriffe. Sie benötigen jetzt 135 Erfahrungspunkte pro Stufe. Ab **Stufe 6** kannst du mit **H**, dann **4** eine ultimative Fähigkeit erlernen. Vaelas **Sternenfall** trifft bis zu zwölf Gegner. Die stärksten Zauber brauchen je nach Held 75 bis 90 Sekunden, bevor sie wieder bereit sind.
+
+**Seit 0.2.4** · Wer kämpft, hält seine Position. Nachrückende Truppen laufen um die Front herum oder warten auf eine Lücke. Das Spiel gleicht unregelmäßige Abstände zwischen Positionsmeldungen aus. Zeige auf ein Truppenporträt, um den Bonus, den Preis und die Wartezeit direkt über der Einheit zu sehen.
 
 **Bildqualität** · AXIOM zeichnet die 3D-Szene standardmäßig in nativer Auflösung. Unter **Einstellungen → 3D-Auflösung** kannst du mit **100 % · Nativ** die Auflösung deines Bildschirms nutzen oder für mehr Bilder pro Sekunde auf 90, 80 oder 67 % wechseln. Die Oberfläche bleibt in voller Auflösung. Der bisherige Launcher 0.2.1 lädt das Spielupdate beim Start automatisch.
 
