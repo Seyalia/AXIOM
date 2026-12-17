@@ -1,4 +1,4 @@
-AXIOM 0.2.5 für Windows – Soundeffekte mit elevenlabs.io
+AXIOM 0.2.7 für Windows – Soundeffekte mit elevenlabs.io
 ========================================================
 
 Bedingungen für die private Nutzung
