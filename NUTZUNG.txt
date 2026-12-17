@@ -1,11 +1,11 @@
-Falkenwacht für Windows – Soundeffekte mit elevenlabs.io
+AXIOM 0.2.0 für Windows – Soundeffekte mit elevenlabs.io
 ========================================================
 
 Bedingungen für die private Nutzung
 
-Du darfst diese kostenlose Version von Falkenwacht auf deinen Windows-PCs
-installieren und privat spielen. Für das Online-Duell brauchst du eine
-Internetverbindung.
+Du darfst diese kostenlose Version von AXIOM auf deinen Windows-PCs
+installieren und privat spielen. Für Training und Duelle über den Launcher
+brauchst du eine Internetverbindung und einen erreichbaren Gastgeber.
 
 Die von Epic Games lizenzierte Technologie, einschließlich der Unreal Engine,
 darfst du nur als untrennbaren Teil des kompilierten Spiels und in dem
@@ -31,13 +31,14 @@ Die Figuren und Gebäude entstanden mit Tripo Studio. Die Modelle wurden
 in Blender bearbeitet und animiert. Teile der Wachbewegungen stammen aus
 Tripo Studio. Die Waldobjekte wurden in Blender prozedural erzeugt.
 
-Die Banner, Truppenporträts, Schiefertextur und Menügrafiken entstanden
-für Falkenwacht mit OpenAI ImageGen. Die Klänge wurden mit ElevenLabs
-(https://elevenlabs.io) erzeugt und mit FFmpeg lokal gemischt.
+Mit OpenAI ImageGen entstanden unter anderem das Wappen, Völkerbilder,
+Banner, Helden- und Truppenporträts, Symbole für Fähigkeiten und Ausbau,
+Verzierungen der Spieloberfläche und die Schiefertextur. Die Klänge wurden
+mit ElevenLabs (https://elevenlabs.io) erzeugt und mit FFmpeg lokal gemischt.
 
 Für die Grafikeffekte kommen unter anderem Niagara-Systeme aus den
 Unreal-Engine-Vorlagen Third Person und Top Down zum Einsatz.
 
-Falkenwacht uses Unreal® Engine. Unreal® is a trademark or registered
+AXIOM uses Unreal® Engine. Unreal® is a trademark or registered
 trademark of Epic Games, Inc. in the United States of America and elsewhere.
 Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
