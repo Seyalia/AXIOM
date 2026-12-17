@@ -1,41 +1,48 @@
-# Falkenwacht · Die letzte Furt
+# AXIOM · 0.2.0
 
-Stell deine Armee auf und durchbrich das gegnerische Tor. Deine Truppen kämpfen selbstständig und ziehen mit jeder neuen Welle wieder ins Feld.
+**[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
-**[Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/Falkenwacht/releases/latest/download/Falkenwacht-Launcher.exe)**
+Führe die **Mondwacht** oder den **Glutbund** ins Duell. Sobald ihr beide verbunden seid, wählst du einen von drei Helden. Stelle deine Armee im Spiel aus 21 Einheitentypen deines Volkes zusammen. Sie zieht mit jeder Welle zum gegnerischen Tor. Für das private 1v1 und das Training gegen einen Bot brauchst du Internet. Der Gastgeber muss seinen Launcher während der Partie geöffnet lassen.
 
-Das private 1v1 und das Training sind kostenlos. Für beides brauchst du eine Einladung und eine Internetverbindung. Warte vor dem Spielen, bis der Gastgeber bereit ist. Er muss den Spielserver bis zum Ende der Partie geöffnet lassen.
+**Du kommst von Version 0.1.0?** Schließe den bisherigen Launcher und lade die neue EXE einmal über den Link oben herunter. Starte AXIOM künftig über diese Datei. Deine bisherige Freigabe gilt auf demselben PC im selben Windows-Konto weiter.
+
+**Updates** lädt der Launcher nach der Erstinstallation beim Öffnen automatisch. Mit einem Klick auf die Versionsnummer kannst du jederzeit außerhalb einer Partie nach einem neuen Stand suchen. Gibt es eine neue Version des Gast-Launchers, wähle **Aktualisieren**. Nach der Prüfung startet der neue Launcher. Du kannst weiterhin dieselbe EXE öffnen.
 
 Der Launcher hat keine Windows-Herausgebersignatur (Authenticode). Verwende nur den Download von dieser Seite. Wenn du dir über die Herkunft der Datei unsicher bist, frag vor dem Öffnen beim Gastgeber nach.
 
-## Erster Start
+## Beim ersten Start
 
-1. Öffne **Falkenwacht-Launcher.exe** und wähle **Installieren**, danach **Spielen**.
-2. Füge den langen **Familiencode** aus deiner privaten Einladung ein und wähle **Speichern und spielen**. Der Launcher merkt sich den Code für dein Windows-Konto. Behalte ihn für dich.
-3. Öffne das Spiel auch später über den Launcher. Er lädt Spielupdates automatisch und bleibt während der Partie im Hintergrund.
+1. Öffne **AXIOM-Launcher.exe** und klicke auf **Installieren**. Wenn du schon freigeschaltet bist, kannst du direkt **Spielen** wählen.
+2. Sobald ihr beide online seid, klicke einmal auf **Zugriff anfragen**. Die Anfrage erscheint beim Gastgeber. Bei Bedarf öffnet er **Anfrage prüfen**. Ihr habt zwei Minuten Zeit.
+3. Vergleicht im direkten Gespräch das Siegel, den angezeigten Namen und alle vier Zeichenblöcke. Ihr müsst nichts eintippen. Nur wenn die Anfrage von dir kommt und alles übereinstimmt, wählt der Gastgeber **Freigeben**. Sonst wählt er **Ablehnen**.
 
-## Zu zweit spielen
+Windows merkt sich die Freigabe für dein Konto. Ist die Zeit abgelaufen, klicke auf **Erneut versuchen**. Vergleicht anschließend das neue Siegel.
 
-Wählt unterschiedliche Völker. Einer spielt die **Mondwacht**, der andere den **Glutbund**.
+## Duell oder Training
 
-1. **Duell erstellen** – Öffne ein Duell, klicke auf **Code kopieren** und schicke deinem Gegenüber den zehnstelligen **Duellcode** für diese Partie.
-2. **Beitreten** – Kopiere den Duellcode, klicke im Spiel auf **Einfügen [V]** und wähle **Beitreten**.
+**Zu zweit** klickt ihr beide auf **Spielen**, wählt euer Wunschvolk und klickt auf **Duell suchen** oder drückt **Enter**. Habt ihr dasselbe Volk gewählt, bekommt der zweite Spieler automatisch das andere Volk. **Esc** oder **Suche abbrechen** beendet die Suche.
 
-Zum Üben wählst du **Training starten**. Die Zeit läuft, sobald du einen Trupp kaufst, etwas ausbaust oder **Gold sparen** wählst.
+**Allein gegen den Bot** spielst du über **Training starten**. Du hast unbegrenzt Zeit für die Heldenwahl. Erst wenn du einen Trupp kaufst oder etwas ausbaust, läuft die Uhr.
 
-## Im Kampf
+## Helden und Armee
 
-| Taste oder Maus | Aktion |
+Das erste Gold kannst du ausgeben, sobald beide Helden bereit sind. Ein Klick auf eine Einheit kauft den angezeigten Trupp für alle kommenden Wellen. Du kannst Stammtruppen, Spezialisten und Elite frei kombinieren.
+
+Für die Mondwacht kämpfen Lyra, Orin und Vaela, für den Glutbund Brann, Kora und Durgan. Klicke auf ein Heldenporträt oder drücke **1–3**. Im Duell hast du dafür 25 Sekunden. Danach übernimmt der erste Held deines Volkes. Zeige mit der Maus auf eine Fähigkeit, um ihre Wirkung zu sehen.
+
+| Taste | Aktion |
 | --- | --- |
-| **1–7** oder Klick auf eine Karte | Trupp kaufen |
-| **A** | Armee aufstellen, ausbauen und Talente wählen |
-| Mit gedrückter linker Maustaste ziehen | Kamera verschieben |
-| Mausrad | Zoomen |
-| **F** | Zum letzten Treffer oder zur eigenen Spitze springen |
-| Klick auf die Übersichtskarte oder ein Volk oben | Zur gewünschten Stelle oder Festung springen |
+| **Tab** | Zwischen Stammtruppen, Spezialisten und Elite wechseln |
+| **1–7** | In der angezeigten Gruppe einen Trupp kaufen |
+| **A** | Armee aufstellen, Einheiten verschieben oder verkaufen |
+| **U** | Goldmine, Angriff oder Rüstung ausbauen |
+| **H**, dann **1–4** | Eine Fähigkeit erlernen oder verbessern |
+| **F** | Zum letzten Treffer oder zur Spitze der eigenen Armee springen |
 | **Leertaste** | Zur Kartenmitte springen |
-| **Esc** | Offenes Menü schließen oder die Rückfrage zum Aufgeben öffnen |
+| **Esc** | Ein Fenster schließen oder im Kampf die Rückfrage zum Aufgeben öffnen |
 
-Unter **Einstellungen** kannst du Ton, Grafik und Bildrate anpassen. Das Spiel merkt sich die ausgewählten Truppen für jedes Volk.
+Dein Held beginnt mit einem Fähigkeitspunkt und erhält bei jedem Stufenaufstieg einen weiteren. Ab **Stufe 6** kannst du die ultimative Fähigkeit erlernen. Dein Held setzt erlernte Fähigkeiten automatisch ein. Fällt er, kehrt er mit der nächsten Welle zurück.
+
+Die Goldmine erhöht dein Einkommen sofort. Verbesserungen an Angriff und Rüstung gelten ab der nächsten Welle.
 
 [Nutzungshinweise](NUTZUNG.txt) · Soundeffekte mit [elevenlabs.io](https://elevenlabs.io)
