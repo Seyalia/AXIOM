@@ -1,12 +1,17 @@
-# AXIOM · 0.2.10 für Windows
+# AXIOM · 0.2.11 für Windows
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
-Der Launcher lädt die jeweils freigegebene Spielversion. Prüfe vor dem [Umstieg auf 0.2.10](#auf-0210-aktualisieren) die Versionszeile.
+Der Launcher lädt die jeweils freigegebene Spielversion. Prüfe vor dem [Umstieg auf 0.2.11](#auf-0211-aktualisieren) die Versionszeile.
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du wirbst Truppen an und stellst sie auf. Sie kämpfen in jeder Welle selbstständig. Zerstöre das gegnerische Tor, um zu gewinnen.
 
-**Neu in 0.2.10**
+**Neu in 0.2.11**
+
+- Halte am Gamepad [**View**](#schnellbefehle-mit-view) gedrückt. Unter dem Porträt steht der Name der Ultimate. Bei **X** siehst du, wie lange sie noch abklingt. Scheitert ein Einsatz, verschwindet die Meldung beim Heldenwechsel.
+- Stecken Einheiten auf dem **Nordweg** oder **Südweg** in einer Kurve fest, können sie nach kurzem Warten ein Stück zurückgehen. So suchen sie auf ihrem eigenen Weg Platz zum Weiterlaufen.
+
+**Rückblick auf 0.2.10**
 
 - Halte im Kampf **View** für [zehn Schnellbefehle](#schnellbefehle-mit-view). Im [Armeeplaner](#gamepad) brichst du das Verschieben mit **B** ab. Mit **X** kaufst du die Ausbildung des ausgewählten Trupps.
 - **18 neue Kampfgeräusche** machen einzelne Aktionen hörbar. Reißt die Hakenlanze einen Schild weg, rasselt die Kette. Beim Quellhüter hörst du, wie die Heilung zum nächsten Verbündeten springt.
@@ -25,22 +30,22 @@ Windows merkt sich die Freigabe für dein Konto auf diesem PC. Ist die Zeit abge
 
 Der Launcher hat keine Windows-Herausgebersignatur. Verwende nur den Download von dieser Seite. Bei Zweifeln frag vor dem Öffnen den Gastgeber.
 
-## Auf 0.2.10 aktualisieren
+## Auf 0.2.11 aktualisieren
 
 Der **Gast-Launcher bleibt auf 0.2.1**. Die Versionszeile zeigt die Spielversion. Eure Freigabe bleibt gültig.
 
 1. Beendet die Partie und schließt das Spiel. Öffnet beide Launcher neu oder klickt auf die Versionszeile. Sobald das Update freigegeben ist, lädt der Launcher es automatisch.
-2. Wartet, bis beide PCs **Version 0.2.10** und **Spielen** anzeigen. Steht dort noch **0.2.9**, behaltet vorerst den bisherigen Server.
-3. Erst jetzt schließt der Gastgeber seinen Launcher, beendet den Spielserver und aktualisiert ihn separat auf 0.2.10. Danach öffnet er seinen Launcher wieder und wählt bei Bedarf **Server neu starten**. Einen separat gestarteten Server startet er selbst neu. Sobald **Gastgeber online** erscheint, könnt ihr spielen.
+2. Wartet, bis beide PCs **Version 0.2.11** und **Spielen** anzeigen. Steht dort noch **0.2.10**, behaltet vorerst den bisherigen Server.
+3. Erst jetzt schließt der Gastgeber seinen Launcher, beendet den Spielserver und aktualisiert ihn separat auf 0.2.11. Danach öffnet er seinen Launcher wieder und wählt bei Bedarf **Server neu starten**. Einen separat gestarteten Server startet er selbst neu. Sobald **Gastgeber online** erscheint, könnt ihr spielen.
 
 Im Gast-Launcher **0.2.0** wählst du zuerst **Aktualisieren**. Hast du noch **0.1.0**, schließe ihn und lade die EXE über den Link oben herunter.
 
 ### Steam Deck
 
-Wenn du ein separates Deck-Paket für 0.2.10 erhalten hast, folge der beiliegenden Anleitung. Entpacke die portable Fassung in einen eigenen Ordner und füge **AxiomDeck.exe** als Steam-fremdes Spiel hinzu. Wähle eine stabile Proton-Version und in Steam Input das Gamepad-Layout. Ein Spieltest unter Proton auf dem Deck steht aus.
+Das separate Deck-Paket für **0.2.11** enthält die Windows-Version mit einem eigenen Startprogramm. Auf einem Steam Deck OLED startete 0.2.11 unter Proton 11 in 1280 × 800 und verband sich mit dem lokalen Trainingsserver. Folge für den neuen Stand der beiliegenden Anleitung. Entpacke die portable Fassung in einen eigenen Ordner und füge **AxiomDeck.exe** als Steam-fremdes Spiel hinzu. Wähle eine stabile Proton-Version und in Steam Input das Gamepad-Layout.
 
 - **Lokales Training** startet mit leeren Startoptionen.
-- **Für ein Duell** brauchst du ein Paket mit Online-Freigabe, Internet und einen laufenden Gastgeber für 0.2.10. Trage als einzige Startoption `-Online` ein. Gib den Zugangscode ausschließlich im Verbindungsfenster ein.
+- **Für ein Duell** brauchst du Internet und ein Paket mit Online-Freigabe. Auf dem Deck und beim Gastgeber muss dieselbe Spielversion laufen. Steigt der Gastgeber auf **0.2.11** um, brauchst du auch auf dem Deck ein Paket für **0.2.11**. Trage als einzige Startoption `-Online` ein. Gib den Zugangscode ausschließlich im Verbindungsfenster ein.
 
 ## Duell oder Training
 
@@ -158,6 +163,8 @@ Halte in der Kampfansicht **View** (zwei überlappende Rechtecke) und tippe die 
 | **A** | Kamera zur eigenen Basis bewegen |
 | **Y** | Zum ersten kaufbaren Trupp im Shop springen |
 | **B** | Bildrate ein- oder ausblenden |
+
+Halte **View** und wähle mit **LB / RB** einen Helden. Unter dem Porträt steht der Name seiner Ultimate. Bei **X** siehst du, ob du sie einsetzen kannst. Klingt sie noch ab, siehst du dort die verbleibende Zeit. Beim Heldenwechsel verschwindet die Meldung über einen fehlgeschlagenen Einsatz.
 
 Lass **View** los, bevor du mit **A** einen Trupp oder mit **X** eine Ausbildung kaufst. Auf dem Steam Deck heißen die Schultertasten **L1 / R1** und die Trigger **L2 / R2**.
 
