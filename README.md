@@ -1,91 +1,156 @@
-# AXIOM · 0.2.8
+# AXIOM · 0.2.9 für Windows
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
-Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du entscheidest, wen du anwirbst und wo deine Truppen stehen. Mit jeder Welle ziehen sie von selbst in den Kampf. Zerstöre das gegnerische Tor, um zu gewinnen. Stehen nach 18 Spielminuten noch beide Tore, zählen zuerst die übrigen Trefferpunkte der Tore und bei Gleichstand die der Türme. Sind auch diese gleich, endet die Partie unentschieden.
+Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du wirbst Truppen an und stellst sie auf. Sie kämpfen in jeder Welle selbstständig. Zerstöre das gegnerische Tor, um zu gewinnen.
 
-**Neu in 0.2.8** · Im Draft kannst du Truppen beider Völker kombinieren. In beiden Spielarten wirbst du während der Partie bis zu drei Helden und sechs Minenarbeiter an. Nach drei und sieben Spielminuten wählst du eine Gabe. In der Elite kämpfen jetzt auch Drachen und Riesen.
+**Neu in 0.2.9**
+
+- Sobald die Karte feststeht, wählst du im Draft neun Truppentypen. Die neue Leiste zeigt alle neun Truppen, dein Gold und die Ausbausymbole. Auf Reifklamm und Sonnenklamm kannst du deine Armee über mehrere Brücken schicken.
+- Bei **[40 der 50 Gaben](#gaben)** hat sich die Wirkung geändert. Bei allen 50 zeigen dir das aufleuchtende Siegel und ein Zähler, wann und wie oft die Gabe ausgelöst wurde.
+- Du kannst auch mit dem **[Gamepad](#gamepad)** spielen. Der Armeeplaner erkennt jetzt kurze, schnelle Ziehbewegungen. Beim Ausbilden im Shop kannst du **Umschalt** direkt nach der Ziffer loslassen, ohne versehentlich einen Trupp zu kaufen.
 
 Für das private 1v1 und das Training gegen den Bot brauchst du Internet und die Freigabe des Gastgebers. Sein PC muss online bleiben. Lasst beide Launcher bis zum Spielende geöffnet.
 
 ## Beim ersten Start
 
-1. Öffne **AXIOM-Launcher.exe** und klicke auf **Installieren**. Hast du bereits Zugriff, wähle anschließend **Spielen**.
-2. Für die erste Freigabe müssen beide Launcher online sein. Klicke einmal auf **Zugriff anfragen**. Die Anfrage erscheint beim Gastgeber. Bei Bedarf öffnet er **Anfrage prüfen**.
-3. Vergleicht innerhalb von zwei Minuten im direkten Gespräch das Siegel, den angezeigten Namen und alle vier Zeichenblöcke. Ihr müsst nichts eintippen. Nur wenn die Anfrage von dir kommt und alles übereinstimmt, wählt der Gastgeber **Freigeben**. Sonst wählt er **Ablehnen**.
+1. Öffne **AXIOM-Launcher.exe** und klicke auf **Installieren**. Hast du bereits Zugriff, wähle danach **Spielen**.
+2. Sind beide Launcher online, klicke einmal auf **Zugriff anfragen**. Sieht der Gastgeber kein Fenster, klickt er auf **Anfrage prüfen**.
+3. Vergleicht innerhalb von zwei Minuten im direkten Gespräch das Siegel, den Namen und alle vier Zeichenblöcke. Nur wenn die Anfrage von dir kommt und alles übereinstimmt, wählt der Gastgeber **Freigeben**. Sonst wählt er **Ablehnen**.
 
 Windows merkt sich die Freigabe für dein Konto auf diesem PC. Ist die Zeit abgelaufen, klicke auf **Erneut versuchen**. Vergleicht anschließend das neue Siegel.
 
-Der Launcher hat keine Windows-Herausgebersignatur (Authenticode). Verwende nur den Download von dieser Seite. Wenn du dir über die Herkunft der Datei unsicher bist, frag vor dem Öffnen beim Gastgeber nach.
+Der Launcher hat keine Windows-Herausgebersignatur. Verwende nur den Download von dieser Seite. Bei Zweifeln frag vor dem Öffnen den Gastgeber.
 
-## Auf 0.2.8 aktualisieren
+## Auf 0.2.9 aktualisieren
 
-Beendet zuerst alle Partien. Öffnet dann beide den Launcher neu oder klickt auf die Versionszeile. Nach der Erstinstallation lädt der Launcher Spielupdates automatisch. Prüft vor der Suche, ob ihr beide **Spielversion 0.2.8** seht. Der **Gast-Launcher bleibt auf 0.2.1**. Die bisherige Freigabe bleibt gültig.
+Öffnet nach der Partie beide den Launcher neu oder klickt auf die Versionszeile. Sobald 0.2.9 verfügbar ist, lädt der Launcher das Spielupdate automatisch. Wartet, bis beide Launcher **Version 0.2.9** und **Spielen** anzeigen. Mit 0.2.8 und 0.2.9 könnt ihr kein gemeinsames Duell starten. Der **Gast-Launcher bleibt auf 0.2.1**. Eure Freigabe bleibt gültig.
 
-Der Gastgeber muss auch den privaten Spielserver aktualisieren. Zeigt sein Launcher **Server neu starten**, wählt er das zwischen zwei Partien und wartet auf **Gastgeber online**. Bei einem älteren privaten Launcher schließt er ihn vollständig und öffnet ihn erneut. Einen separat gestarteten Server startet er selbst neu.
+Erst dann aktualisiert der Gastgeber den Spielserver zwischen zwei Partien separat auf 0.2.9. Dafür schließt er Spiel, Launcher und Server. Nach der Aktualisierung öffnet er den privaten Launcher wieder und klickt bei Bedarf auf **Server neu starten**. Einen separat gestarteten Server startet er selbst neu. Sobald **Gastgeber online** erscheint, könnt ihr nach einem Duell suchen.
 
-Mit dem Gast-Launcher **0.2.0** wählst du zuerst **Aktualisieren**. Die geprüfte Kopie startet automatisch. Du kannst dieselbe Verknüpfung weiterverwenden. Hast du noch **0.1.0**, schließe den alten Launcher und lade die EXE einmal über den Link oben herunter.
+Im Gast-Launcher **0.2.0** wählst du zuerst **Aktualisieren**. Hast du noch **0.1.0**, schließe ihn und lade die EXE über den Link oben herunter.
 
 ## Duell oder Training
 
-Wähle **Spielen**, dein Wunschvolk und die Spielart. Mit **Tab** wechselst du im Hauptmenü zwischen **Klassisch** und **Draft**.
+Klicke auf **Spielen**. Im Hauptmenü wählst du dein Volk per Klick oder mit **← / →**. Damit legst du fest, welche Helden du später anwerben kannst.
 
-- **Klassisch** führt direkt aufs Schlachtfeld. Alle Truppen und Helden gehören zu deinem Volk.
-- **Draft** beginnt mit vier Runden. Wähle jeweils eines von zwei Truppenpaketen per Klick auf **Paket wählen** oder mit **1** oder **2**. In den ersten drei Runden legst du jeweils zwei Rollen fest, zuletzt die siebte. Jede Wahl bestimmt das Volk dieser Rollen auf allen drei Truppenstufen. Deine Helden gehören weiterhin zu deinem eigenen Volk. Die Truppen kaufst du anschließend im Kampf.
+- **Zu zweit** klickt ihr beide auf **Duell suchen** oder drückt **Enter**. Mit **Esc** brichst du die Suche ab. Wünscht ihr dasselbe Volk, erhält der zweite Spieler das andere.
+- **Allein** klickst du auf **Training** oder drückst **T**. Mit den Pfeilen neben **Training** oder mit **B** wechselst du vorher den Gegner. **Ausgewogen** eignet sich zum Einstieg. **Ansturm** greift früh an, **Wirtschaft** setzt auf Arbeiter und **Verteidigung** sichert die Front. Bei **Überraschung** entscheidet das Los.
 
-**Zu zweit** wählt ihr beide **dieselbe Spielart** und klickt auf **Duell suchen** oder drückt **Enter**. Habt ihr dasselbe Volk gewählt, erhält der zweite Spieler in der Suche automatisch das andere. **Esc** bricht die Suche ab. Im Draft habt ihr pro Runde bis zu 30 Sekunden. Wer bis dahin kein Paket gewählt hat, erhält eines per Zufall.
+## Karte und Draft
 
-**Allein gegen den Bot** wählst du **Training**. Hier hast du für die Truppenpakete unbegrenzt Zeit. Die Spieluhr startet mit deinem ersten Kauf, etwa einem Trupp oder einem Minenarbeiter.
+Im Duell und im Training lost der Server zuerst die Karte aus. Beide Seiten sehen dieselben Kartenbilder. Nach vier Sekunden beginnt der Draft.
+
+| Karte | Wege von oben nach unten |
+| --- | --- |
+| Sternenfurt | Hauptweg |
+| Reifklamm | Nordweg · Hauptweg |
+| Sonnenklamm | Nordweg · Hauptweg · Südweg |
+
+1. In jeder der **drei Runden** seht ihr dieselben drei Pakete. Zeige auf ein Porträt, um mehr über die Einheit zu erfahren.
+2. Klicke auf ein Paket oder drücke **1**, **2** oder **3**. Deine Wahl steht sofort fest und bleibt für den Gegner verborgen. Ihr dürft beide dasselbe Paket wählen.
+3. Jedes Paket bringt **drei Truppentypen**, je einen für die Haupthausstufen I, II und III. Nach der dritten Wahl hast du neun verschiedene Truppentypen im Shop. Du kannst Truppen beider Völker kombinieren. Helden wirbst du separat an.
+
+Im **Duell** habt ihr **30 Sekunden pro Runde**. Sobald beide gewählt haben, geht es weiter. Wer die Zeit verstreichen lässt, erhält ein zufälliges Paket. Im **Training** kannst du dir für die Wahl beliebig viel Zeit nehmen. Die Spieluhr startet mit deinem ersten Kauf.
+
+## Truppen kaufen und Wege wählen
+
+Unten im Shop siehst du drei Gruppen mit je drei Porträts. Innerhalb jeder Stufe steigen die Preise von links nach rechts. Klicke zum Kaufen auf ein Porträt oder drücke die zugehörige Taste **1–9**.
+
+| Tasten | Haupthaus | Truppentypen |
+| --- | --- | --- |
+| **1–3** | Stufe I · von Anfang an | 3 |
+| **4–6** | Stufe II · 150 Gold | 3 weitere |
+| **7–9** | Stufe III · weitere 260 Gold | 3 weitere |
+
+Ein gesperrtes Porträt führt dich zum **Haupthaus**. Erst wenn du den Ausbau bestätigst, gibst du Gold aus. Jeden verfügbaren Trupp kannst du mehrmals kaufen, solange Gold und Plätze reichen.
+
+Auf **Reifklamm** und **Sonnenklamm** wählst du den Weg **vor dem Kauf**. Klicke unten links auf den Wegnamen oder wechsle mit **Q / E**. Der Stern markiert deine Auswahl, anfangs den Hauptweg. Jeder Trupp bleibt in allen Wellen auf seinem Weg. Ein Wechsel gilt nur für neue Käufe. Helden nehmen immer den Hauptweg. Ein Klick auf die Minikarte bewegt die Kamera.
 
 ## Die erste Welle
 
-Du beginnst mit **120 Gold** und erhältst **2 Gold pro Sekunde**. Probiere zum Einstieg in der Gruppe **Stamm** zweimal **1** und einmal **3**. Damit kaufst du zwei Frontkämpfer und einen Schützen für zusammen 105 Gold. Die erste Welle startet nach 12 Spielsekunden, danach folgt alle 25 Sekunden eine weitere.
+Du startest mit **120 Gold** und erhältst **2 Gold pro Sekunde**. Drücke zum Einstieg zweimal **1**. Je nach Draft kaufst du zwei Frontkämpfer für zusammen 60 Gold oder zwei Schützen für zusammen 90 Gold. Die erste Welle zieht nach **12 Sekunden** los, danach alle **25 Sekunden**.
 
-- **A** öffnet den Armeeplaner. Ziehe den Schützen hinter deine Frontkämpfer oder klicke ihn und dann das Zielfeld an. Ist das Feld besetzt, tauschen beide die Plätze. Die Aufstellung gilt ab der nächsten Welle.
-- Auf **13 Reihen × 5 Spalten** verteilst du bis zu **20 Einheiten**. Jede belegte Position schickt pro Welle einen Kämpfer los. Keine Reihe gibt einen Bonus.
+- **A** öffnet den Armeeplaner. Stelle Nahkämpfer nach vorn und Fernkämpfer dahinter. Ein Klick wählt eine Einheit aus. Halte die linke Maustaste gedrückt und ziehe das Porträt auf ein anderes Feld **desselben Wegs**. Ist das Zielfeld belegt, tauschen beide Plätze. Mit **Esc** brichst du das Ziehen ab. Die Aufstellung gilt ab der nächsten Welle.
+- Auf **13 Reihen × 5 Spalten** hast du **20 Truppenplätze für alle Wege zusammen**. Jeder belegte Platz schickt pro Welle einen Kämpfer los.
 - Um Platz zu schaffen, klicke auf eine Einheit und dann auf **Verkaufen**. Normalerweise erhältst du den halben Kaufpreis abgerundet zurück, soweit Platz im Goldlager ist.
-- Halte die **Brückenmitte** für **+1 Gold pro Sekunde**. Dafür brauchst du im Umkreis von 6 Metern mehr lebende Truppen als dein Gegner. Helden und Trugbilder zählen nicht mit. Bei Gleichstand erhält niemand den Bonus.
+- Halte die **Mitte der Hauptbrücke** für **+1 Gold pro Sekunde**. Dafür brauchst du im Umkreis von 6 Metern mehr lebende Truppen als dein Gegner. Helden und Trugbilder zählen nicht mit.
 
 ## Ausbau und Ausbildung
 
-Öffne mit **U** den Ausbau oder klicke auf die Goldanzeige. In der **Goldmine** wirbst du mit **W** bis zu sechs Arbeiter an. Der erste kostet 100 Gold. Jeder erhöht dein Einkommen sofort um 1 Gold pro Sekunde. Du kannst bis zu 600 Gold aufbewahren.
+Ein Klick auf ein Ausbausymbol neben den Truppen kauft die Verbesserung sofort. Mit **U** und **← / →** wählst du ein Symbol aus, mit **Enter** kaufst du.
 
-Im **Haupthaus** schaltest du für 150 Gold die Spezialisten auf Stufe II und für weitere 260 Gold die Elite auf Stufe III frei. Jede Stufe bietet sieben Einheiten. Mit **Tab** wechselst du zwischen den Gruppen und mit **1–7** kaufst du je eine Einheit. **Angriff** und **Rüstung** lassen sich bis zur Stufe des Haupthauses ausbauen und wirken ab der nächsten Welle.
+Mit **U**, dann **W** wirbst du einen Minenarbeiter an. Der erste kostet **100 Gold**. Jeder Arbeiter bringt sofort **1 Gold pro Sekunde** zusätzlich. Das Lager fasst 600 Gold.
 
-| Taste | Stamm | Spezial | Elite |
-| --- | --- | --- | --- |
-| **3** | Schütze · 45 Gold | Magier · 105 Gold | Magier · 155 Gold |
-| **4** | Reiter · 120 Gold | Reiter · 180 Gold | Eisdrache oder Aschedrache · 350 Gold |
-| **5** | Wache · 110 Gold | Wache · 165 Gold | Mondtitan oder Feuerriese · 300 Gold |
+Deine **Goldmine** hat anfangs **einen Arbeitsplatz**. Mit dem Haupthaus auf **Stufe II** hast du **drei Arbeitsplätze**, auf **Stufe III** sechs. Auch deine Siedlung hinter dem Tor wächst mit jedem Ausbau des Haupthauses. **Angriff** und **Rüstung** kannst du bis zur Stufe des Haupthauses ausbauen. Sie wirken ab der nächsten Welle.
 
-Klicke im **Armeeplaner** auf eine Truppe und rechts auf **Ausbilden**. Die Ausbildung wirkt sofort auf alle vorhandenen und künftigen Truppen dieser Art. Schützen lernen ab Stufe II **Doppelschuss** und danach ab Stufe III **Panzerbrecher**. Für Drachen und Riesen gibt es auf Stufe III direkt **Drachenflug** und **Erdspalter**.
+Ein **Stern am Shopporträt** zeigt die nächste Ausbildung an. Leuchtet er hell, kaufst du sie mit **Rechtsklick** oder **Umschalt + 1–9**. Nimm die Ziffer am Porträt. Ein bronzefarbener Stern bedeutet, dass noch Gold fehlt. Du kannst auch im **Armeeplaner** eine Einheit anklicken und **Ausbilden** wählen. Die Ausbildung wirkt sofort auf alle vorhandenen und künftigen Truppen dieser Art.
 
-## Helden und Armee
+- **Quellhüter** heilen mit der ersten Ausbildung bis zu drei Verbündete nacheinander. Mit der zweiten springt die Heilung auf eine vierte Einheit und löst Flüche.
+- Mit **Magiefokus** ruft der **Glutrufer** bei einem Treffer einen Meteor herab, wenn mindestens zwei Gegner im Zielkreis stehen. Das geht alle acht Sekunden. Nach der zweiten Ausbildung können zwei getrennte Gruppen getroffen werden. Jeder Gegner erleidet nur einen Meteortreffer.
 
-Mit **H** öffnest du **Helden anwerben**. Klicke auf das gewünschte Porträt oder drücke dort **1–3**. Der erste Held kostet **300 Gold**, der zweite **400 Gold**, der dritte **500 Gold**. Für die Mondwacht kämpfen Lyra, Orin und Vaela, für den Glutbund Brann, Kora und Durgan. Alle angeworbenen Helden kämpfen gleichzeitig und belegen keinen der 20 Truppenplätze.
+**Drachen** fliegen auch ohne Ausbildung über eigenes und gegnerisches Fußvolk hinweg. Nahkämpfer können sie in Reichweite treffen. Mit der passenden Ausbildung hinterlässt der **Aschedrache** beim Überflug eine brennende Spur. Der **Eisdrache** steigt mit **Eissturz** auf und lässt bis zu drei Eisspeere auf die gegnerische Formation fallen.
 
-- Klicke oben links auf ein Heldenporträt, um dessen Fähigkeiten zu sehen. Der Ring zeigt den Fortschritt zur nächsten Stufe. Jeder lebende Held erhält Erfahrung für Gegner, die im Umkreis von 12 Metern fallen. Gefallene Helden kehren mit der nächsten Welle zurück.
-- Jeder Held beginnt mit einem Fähigkeitspunkt und erhält pro Stufe einen weiteren. Klicke auf eines der ersten drei Symbole, um eine Grundfähigkeit zu lernen oder zu verbessern. Dein Held setzt sie automatisch ein.
-- Ab **Heldenstufe 6** lernst du die **Ultimate** mit einem freien Punkt am vierten Symbol. Zum Auslösen wählst du den Helden und drückst im Kampf **R** oder klickst erneut auf das bereite Symbol. Dein Held braucht ein passendes Ziel in Reichweite.
+Über den Gegnern erkennst du **Brand, Verlangsamung und Schwäche** an eigenen Symbolen. Die kurze Leiste zeigt die verbleibende Zeit. Halte den Mauszeiger über eine betroffene Einheit, um die Wirkung nachzulesen.
+
+## Helden
+
+Drücke **H**, dann **1–3**, um einen Helden deines Volkes anzuwerben. Der erste kostet **300 Gold**, der zweite **400**, der dritte **500**. Alle drei kämpfen gleichzeitig und belegen keine Truppenplätze. Jeder der 24 Heldenzauber hat eigene Bewegungen und Klänge.
+
+- Helden erhalten Erfahrung, wenn im Umkreis von 12 Metern Gegner fallen. Gefallene Helden kehren mit der nächsten Welle zurück.
+- Jeder Held startet mit einem Punkt und erhält pro Stufe einen weiteren. Klicke oben links auf sein Porträt und dann auf eine Fähigkeit. Die ersten drei Fähigkeiten setzt dein Held automatisch ein.
+- Ab **Stufe 6** kannst du am vierten Symbol die **Ultimate** lernen. Du löst sie selbst aus. Wähle den Helden und klicke erneut auf das Symbol oder drücke **R**, sobald ein passendes Ziel in Reichweite ist.
 
 ## Gaben
 
-Nach **3 und 7 Spielminuten** pausiert der Kampf. Ihr seht dieselben drei Karten und wählt unabhängig voneinander je eine Gabe per Klick oder mit **1–3**. Sobald beide gewählt haben, geht der Kampf weiter. Nach 30 Sekunden entscheidet für offene Wahlen der Zufall, auch im Training.
+Nach **3 und 7 Spielminuten** pausiert der Kampf. Beide Seiten sehen dieselben drei Gaben. Wählt per Klick oder mit **1–3** je eine davon. Sobald beide gewählt haben, geht es weiter. Wer nach 30 Sekunden noch keine Gabe gewählt hat, erhält eine zufällige. Das gilt auch im Training.
 
-Manche Gaben verändern die Regeln der nächsten Welle. Mit **Königsgambit** erhältst du beim ersten Verkauf je Welle den vollen Kaufpreis zurück, sofern Platz im Goldlager ist. Dafür setzt der nächste Rekrut seine erste Welle aus. Der Armeeplaner markiert ihn mit einem Pausenzeichen.
+Jede der **50 Gaben** hat ein eigenes Siegel. Neben der Minikarte findest du die Siegel deiner gewählten Gaben. Zeige auf ein Siegel, um ab der ersten Auslösung den Zähler zu sehen. Ein Klick öffnet deine Karten, während der Kampf weiterläuft.
 
-Klicke später neben der Minikarte auf ein Gabensymbol, um die Wirkung nachzulesen. Währenddessen läuft der Kampf weiter.
+- **Brückenblitz** springt von einem getroffenen Gegner in der Brückenmitte auf bis zu drei weitere Feinde über. Die ganze Kette zählt als eine Auslösung.
+- **Steinschlag** trifft nach zwei Sekunden dieselbe Stelle erneut. Risse im Boden zeigen dir, wo der zweite Einschlag droht.
+- Mit **Königsgambit** erhältst du beim ersten Verkauf je Welle den vollen Kaufpreis zurück, sofern Platz im Goldlager ist. Nur wenn du Bonusgold erhältst, setzt der nächste Rekrut seine erste Welle aus. Verkaufst du ihn vorher, übernimmt sein Ersatz die Pause.
+
+## Gamepad
+
+Mit dem **linken Stick** bewegst du den Zeiger frei. Mit dem **Steuerkreuz** springst du von Feld zu Feld. Die Tasten folgen der Xbox-Belegung.
+
+| Eingabe | Aktion |
+| --- | --- |
+| **A** | Auswählen oder bestätigen |
+| **B** oder **Menü** | Zurückgehen oder abbrechen |
+| **Y** | Armeeplaner öffnen oder schließen |
+| **A halten** und **Steuerkreuz** | Im Planer einen Trupp verschieben. Lass **A** über dem Zielfeld los. |
+| **X** | Am Shopporträt mit hellem Stern die nächste Ausbildung kaufen |
+| **LB / RB** | Im Hauptmenü den Trainingsgegner wechseln, im Kampf den Weg für neue Truppen wählen |
+| **Linken Stick drücken** | Heldenmenü öffnen oder schließen |
+| **Rechter Stick** | Kamera bewegen. Drücke den Stick, um zum letzten Treffer oder zur eigenen Spitze zu springen. |
+| **LT / RT** | Herauszoomen / hineinzoomen |
+| **Ansicht** | Im Kampfbericht zwischen **Einheiten** und **Wege** wechseln, falls ein Vergleich verfügbar ist |
 
 ## Kamera und Anzeige
 
 | Eingabe | Aktion |
 | --- | --- |
+| **Linke Maustaste** | Auf freiem Feld die Kamera ziehen oder auf der Minikarte einen Weg anklicken |
 | **Mausrad** | Kamerabstand ändern |
 | **F** | Zum letzten Treffer oder zur Spitze der eigenen Armee springen |
-| **Leertaste** | Zur Kartenmitte springen |
+| **Leertaste** | Zur Hauptbrücke springen |
 | **F3** | Bildrate und mittlere Bildzeit ein- oder ausblenden |
 | **Esc** | Ein Fenster schließen oder im Kampf die Rückfrage zum Aufgeben öffnen |
 
 Unter **Einstellungen → 3D-Auflösung** kannst du die Renderauflösung der Spielwelt senken. Die Oberfläche bleibt in voller Auflösung.
+
+## Sieg und Niederlage
+
+Alle Wege führen zum selben Turm und Tor. Zerstöre zuerst den Turm, dann das Tor. Der Turm verursacht **55 Grundschaden** pro Schuss, das Tor **64**. Ab **12:00** nehmen beide Tore doppelten Schaden. Für den Bonus zählt der Zeitpunkt des Treffers.
+
+Um **16:52** startet die **41. und letzte Welle**. Danach bleiben höchstens 68 Sekunden. Aufstellung, Truppenkauf, Verkauf und Ausbau sind abgeschlossen. Die Leiste unten zeigt, welche Überlebenden du noch ausbilden kannst. Wähle ein Porträt und bestätige im Armeeplaner. Du kannst weiterhin Helden anwerben und Fähigkeiten einsetzen. Gefallene Helden kehren jetzt nicht mehr zurück.
+
+Stehen nach **18 Spielminuten** beide Tore, gewinnt die Seite, deren Tor mehr Trefferpunkte hat. Bei Gleichstand entscheiden die Trefferpunkte der Türme. Sind auch diese gleich oder fallen beide Tore gleichzeitig, endet die Partie unentschieden.
+
+Bei einem **Sieg** fügt sich dein Schild zusammen, bei einer **Niederlage** zerbricht er. Mit **Leertaste**, **Enter** oder **Esc** springst du direkt zum **Kampfbericht**. Dort siehst du die gespielte Karte, Wellen, Einsätze, Schaden, Heilung und Abschüsse.
+
+Gab es auf **Reifklamm** oder **Sonnenklamm** mindestens einen Einsatz, öffnest du mit **Tab** oder einem Klick auf **Wege** den Vergleich. Für jeden Weg siehst du die Einsätze und den Schaden an Turm und Tor, links für deine Armee und rechts für den Gegner. Mit **Tab** wechselst du zurück zu **Einheiten**. Mit **Enter** oder **Esc** kehrst du ins Hauptmenü zurück.
 
 [Nutzungshinweise](NUTZUNG.txt) · Soundeffekte mit [elevenlabs.io](https://elevenlabs.io)
