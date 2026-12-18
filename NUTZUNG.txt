@@ -1,11 +1,13 @@
-AXIOM 0.2.8 für Windows – Soundeffekte mit elevenlabs.io
+AXIOM 0.2.9 für Windows – Soundeffekte mit elevenlabs.io
 ========================================================
 
 Bedingungen für die private Nutzung
 
-Du darfst diese kostenlose Version von AXIOM auf deinen Windows-PCs
-installieren und privat spielen. Für Training und Duelle über den Launcher
-brauchst du eine Internetverbindung und einen erreichbaren Gastgeber.
+Du darfst diese kostenlose Windows-Version von AXIOM auf deinen Windows-PCs
+und auf deinem Steam Deck über Proton installieren und privat spielen.
+Das Deck-Paket unterstützt lokales Training ohne Internet. Für den
+Windows-Launcher und Online-Duelle brauchst du eine Internetverbindung
+und einen erreichbaren Gastgeber.
 
 Die von Epic Games lizenzierte Technologie, einschließlich der Unreal Engine,
 darfst du nur als untrennbaren Teil des kompilierten Spiels und in dem
@@ -27,21 +29,31 @@ Rechte aus diesen Lizenzen bleiben unberührt.
 
 Mitwirkende und Werkzeuge
 
-Die Figuren und Gebäude entstanden mit Tripo Studio. Die Modelle wurden
-in Blender bearbeitet und animiert. Teile der Wachbewegungen stammen aus
-Tripo Studio. Die Waldobjekte wurden in Blender prozedural erzeugt.
+Die Figuren und Teile der Gebäude entstanden mit Tripo Studio. Die Modelle
+wurden in Blender bearbeitet und animiert. Teile der Wachbewegungen stammen
+aus Tripo Studio. In Blender entstanden auch die Brücken, Pflanzen und
+Felsformationen auf Sternenfurt, Reifklamm und Sonnenklamm.
 
 Mit OpenAI ImageGen entstanden die Völkerbilder, die Porträts von Helden
-und Truppen sowie die Menühintergründe und die Schiefertextur.
+und Truppen, die Menühintergründe, die Schiefertextur und die Kartenbilder
+für Sternenfurt, Reifklamm und Sonnenklamm. Mit ImageGen entstanden auch
+die Bediensymbole, die Symbole für Fähigkeiten und Ausbau sowie die Zeichen
+für 50 Gaben und zwei Schmuckzeichen. Für AXIOM wurden diese Motive auf
+28 Symbolbögen verteilt.
+Wappen, Wortmarke und Verzierungen sind eigene Vektorzeichnungen für AXIOM.
+
 Eigene Materialien berechnen die Steinplatten, die Strömung und die
-Lichtstufen auf den Figuren direkt im Spiel.
-Wappen, Wortmarke, Verzierungen und Symbole für Fähigkeiten und Ausbau
-basieren auf eigenen Vektorzeichnungen für AXIOM.
-Die Klänge entstanden mit ElevenLabs (https://elevenlabs.io) und wurden mit FFmpeg
-lokal gemischt.
+Lichtstufen auf den Figuren direkt im Spiel. Für AXIOM entwickelte Shader
+zeichnen die Eisspeere von Eissturz und den Steinkreis von Mondbann.
+Weitere Shader erzeugen die Meteore des Glutrufers, den Abgrund des
+Rissformers, die Heilkette des Quellhüters und das Beben des Runenschmieds.
 
 Für die Grafikeffekte kommen unter anderem Niagara-Systeme aus den
 Unreal-Engine-Vorlagen Third Person und Top Down zum Einsatz.
+
+Für die Kampfgeräusche wurden Klänge von ElevenLabs (https://elevenlabs.io)
+mit synthetisch erzeugten Geräuschen kombiniert. Schnitt und Mischung
+erfolgten lokal mit Python und FFmpeg.
 
 AXIOM uses Unreal® Engine. Unreal® is a trademark or registered
 trademark of Epic Games, Inc. in the United States of America and elsewhere.
