@@ -1,16 +1,19 @@
-# AXIOM · 0.2.9 für Windows
+# AXIOM · 0.2.10 für Windows
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
+Der Launcher lädt die jeweils freigegebene Spielversion. Prüfe vor dem [Umstieg auf 0.2.10](#auf-0210-aktualisieren) die Versionszeile.
+
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du wirbst Truppen an und stellst sie auf. Sie kämpfen in jeder Welle selbstständig. Zerstöre das gegnerische Tor, um zu gewinnen.
 
-**Neu in 0.2.9**
+**Neu in 0.2.10**
 
-- Sobald die Karte feststeht, wählst du im Draft neun Truppentypen. Die neue Leiste zeigt alle neun Truppen, dein Gold und die Ausbausymbole. Auf Reifklamm und Sonnenklamm kannst du deine Armee über mehrere Brücken schicken.
-- Bei **[40 der 50 Gaben](#gaben)** hat sich die Wirkung geändert. Bei allen 50 zeigen dir das aufleuchtende Siegel und ein Zähler, wann und wie oft die Gabe ausgelöst wurde.
-- Du kannst auch mit dem **[Gamepad](#gamepad)** spielen. Der Armeeplaner erkennt jetzt kurze, schnelle Ziehbewegungen. Beim Ausbilden im Shop kannst du **Umschalt** direkt nach der Ziffer loslassen, ohne versehentlich einen Trupp zu kaufen.
+- Halte im Kampf **View** für [zehn Schnellbefehle](#schnellbefehle-mit-view). Im [Armeeplaner](#gamepad) brichst du das Verschieben mit **B** ab. Mit **X** kaufst du die Ausbildung des ausgewählten Trupps.
+- **18 neue Kampfgeräusche** machen einzelne Aktionen hörbar. Reißt die Hakenlanze einen Schild weg, rasselt die Kette. Beim Quellhüter hörst du, wie die Heilung zum nächsten Verbündeten springt.
+- **Lyra** kann mit Mondquell noch beim Auslösen zu einem verwundeten Verbündeten wechseln. Der Zauber überspringt eigene Trugbilder. Nach ihren Zaubern kehren Lyra, Orin, Vaela und Kora ohne die bisherige kurze Pause in die Ausgangshaltung zurück.
+- Bei einer **Wiederverbindung** zur laufenden Partie bleiben die ausgeloste Karte, deine bestätigten Pakete und die Wege deiner gekauften Truppen erhalten.
 
-Für das private 1v1 und das Training gegen den Bot brauchst du Internet und die Freigabe des Gastgebers. Sein PC muss online bleiben. Lasst beide Launcher bis zum Spielende geöffnet.
+Für Duelle und Training über den Windows-Launcher brauchst du Internet und die Freigabe des Gastgebers. Sein PC muss online bleiben. Lasst beide Launcher bis zum Spielende geöffnet.
 
 ## Beim ersten Start
 
@@ -22,13 +25,22 @@ Windows merkt sich die Freigabe für dein Konto auf diesem PC. Ist die Zeit abge
 
 Der Launcher hat keine Windows-Herausgebersignatur. Verwende nur den Download von dieser Seite. Bei Zweifeln frag vor dem Öffnen den Gastgeber.
 
-## Auf 0.2.9 aktualisieren
+## Auf 0.2.10 aktualisieren
 
-Öffnet nach der Partie beide den Launcher neu oder klickt auf die Versionszeile. Sobald 0.2.9 verfügbar ist, lädt der Launcher das Spielupdate automatisch. Wartet, bis beide Launcher **Version 0.2.9** und **Spielen** anzeigen. Mit 0.2.8 und 0.2.9 könnt ihr kein gemeinsames Duell starten. Der **Gast-Launcher bleibt auf 0.2.1**. Eure Freigabe bleibt gültig.
+Der **Gast-Launcher bleibt auf 0.2.1**. Die Versionszeile zeigt die Spielversion. Eure Freigabe bleibt gültig.
 
-Erst dann aktualisiert der Gastgeber den Spielserver zwischen zwei Partien separat auf 0.2.9. Dafür schließt er Spiel, Launcher und Server. Nach der Aktualisierung öffnet er den privaten Launcher wieder und klickt bei Bedarf auf **Server neu starten**. Einen separat gestarteten Server startet er selbst neu. Sobald **Gastgeber online** erscheint, könnt ihr nach einem Duell suchen.
+1. Beendet die Partie und schließt das Spiel. Öffnet beide Launcher neu oder klickt auf die Versionszeile. Sobald das Update freigegeben ist, lädt der Launcher es automatisch.
+2. Wartet, bis beide PCs **Version 0.2.10** und **Spielen** anzeigen. Steht dort noch **0.2.9**, behaltet vorerst den bisherigen Server.
+3. Erst jetzt schließt der Gastgeber seinen Launcher, beendet den Spielserver und aktualisiert ihn separat auf 0.2.10. Danach öffnet er seinen Launcher wieder und wählt bei Bedarf **Server neu starten**. Einen separat gestarteten Server startet er selbst neu. Sobald **Gastgeber online** erscheint, könnt ihr spielen.
 
 Im Gast-Launcher **0.2.0** wählst du zuerst **Aktualisieren**. Hast du noch **0.1.0**, schließe ihn und lade die EXE über den Link oben herunter.
+
+### Steam Deck
+
+Wenn du ein separates Deck-Paket für 0.2.10 erhalten hast, folge der beiliegenden Anleitung. Entpacke die portable Fassung in einen eigenen Ordner und füge **AxiomDeck.exe** als Steam-fremdes Spiel hinzu. Wähle eine stabile Proton-Version und in Steam Input das Gamepad-Layout. Ein Spieltest unter Proton auf dem Deck steht aus.
+
+- **Lokales Training** startet mit leeren Startoptionen.
+- **Für ein Duell** brauchst du ein Paket mit Online-Freigabe, Internet und einen laufenden Gastgeber für 0.2.10. Trage als einzige Startoption `-Online` ein. Gib den Zugangscode ausschließlich im Verbindungsfenster ein.
 
 ## Duell oder Training
 
@@ -121,12 +133,33 @@ Mit dem **linken Stick** bewegst du den Zeiger frei. Mit dem **Steuerkreuz** spr
 | **B** oder **Menü** | Zurückgehen oder abbrechen |
 | **Y** | Armeeplaner öffnen oder schließen |
 | **A halten** und **Steuerkreuz** | Im Planer einen Trupp verschieben. Lass **A** über dem Zielfeld los. |
-| **X** | Am Shopporträt mit hellem Stern die nächste Ausbildung kaufen |
+| **X** | Im Shop am hellen Stern die nächste Ausbildung kaufen. Im Planer gilt die rechts angezeigte Ausbildung. |
 | **LB / RB** | Im Hauptmenü den Trainingsgegner wechseln, im Kampf den Weg für neue Truppen wählen |
 | **Linken Stick drücken** | Heldenmenü öffnen oder schließen |
 | **Rechter Stick** | Kamera bewegen. Drücke den Stick, um zum letzten Treffer oder zur eigenen Spitze zu springen. |
 | **LT / RT** | Herauszoomen / hineinzoomen |
-| **Ansicht** | Im Kampfbericht zwischen **Einheiten** und **Wege** wechseln, falls ein Vergleich verfügbar ist |
+| **View** (Ansicht) | Im Kampf für Schnellbefehle halten. Im Kampfbericht kurz drücken, um zwischen **Einheiten** und **Wege** zu wechseln, falls ein Vergleich verfügbar ist. |
+
+Im **Armeeplaner** wählst du mit einem kurzen Druck auf **A** einen Trupp aus. **X** kauft die rechts angezeigte Ausbildung auch dann, wenn der Zeiger schon über einem anderen Trupp steht. Um eine Verschiebung abzubrechen, drücke **B**, während du **A** noch hältst. Lass dann **A** los. Der Trupp bleibt stehen und der Planer bleibt offen.
+
+### Schnellbefehle mit View
+
+Halte in der Kampfansicht **View** (zwei überlappende Rechtecke) und tippe die gewünschte Taste an. Verfügbare Befehle gelten sofort. Ausbauten und Arbeiter kosten Gold.
+
+| Mit gedrückter View-Taste | Aktion |
+| --- | --- |
+| **Steuerkreuz ↑** | Haupthaus ausbauen |
+| **Steuerkreuz ↓** | Arbeiter anwerben oder, falls angezeigt, die Goldmine ausbauen |
+| **Steuerkreuz ←** | Angriff verbessern |
+| **Steuerkreuz →** | Rüstung verbessern |
+| **LB** | Vorherigen angeworbenen Helden auswählen |
+| **RB** | Nächsten angeworbenen Helden auswählen |
+| **X** | Bereite Ultimate des gewählten Helden einsetzen |
+| **A** | Kamera zur eigenen Basis bewegen |
+| **Y** | Zum ersten kaufbaren Trupp im Shop springen |
+| **B** | Bildrate ein- oder ausblenden |
+
+Lass **View** los, bevor du mit **A** einen Trupp oder mit **X** eine Ausbildung kaufst. Auf dem Steam Deck heißen die Schultertasten **L1 / R1** und die Trigger **L2 / R2**.
 
 ## Kamera und Anzeige
 
