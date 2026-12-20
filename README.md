@@ -1,19 +1,20 @@
-# AXIOM für Windows · 0.3.0 „Bestiarium“
+# AXIOM für Windows · 0.3.1
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
-Der Launcher lädt die zuletzt freigegebene Spielversion. Diese Anleitung beschreibt **0.3.0** und die [Schritte zum Aktualisieren](#auf-030-aktualisieren).
+Diese Anleitung beschreibt **0.3.1**. Der Launcher lädt die zuletzt freigegebene Spielversion. [So aktualisierst du das Spiel](#auf-031-aktualisieren).
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du wirbst Truppen an und stellst sie auf. Sie kämpfen in jeder Welle selbstständig. Zerstöre das gegnerische Tor, um zu gewinnen.
 
 Für Duelle und Training über den Windows-Launcher brauchst du Internet und die Freigabe des Gastgebers. Sein PC muss online bleiben. Lasst beide Launcher bis zum Spielende geöffnet.
 
-**Neu in 0.3.0**
+**Neu in 0.3.1**
 
-- Das **Bestiarium** bringt 14 Kreaturen in den [Draft](#karte-und-draft). Der Silberluchs schlägt zweimal zu. Die Rubinkobra heilt sich mit jedem Biss.
-- Im [Rangspiel](#rangspiel) kämpft ihr um Rangpunkte. Im normalen Duell und im Training bleibt euer Punktestand gleich.
-- Auf umkämpften **Seitenbrücken** rücken Nahkämpfer nebeneinander vor, wenn genug Platz ist. Der Lichtträger kann mit **Mondorbit** beide Flanken schützen.
-- **Vier Musikstücke** begleiten dich im Spiel, eins fürs Hauptmenü und eins pro Arena. Sobald die Karte feststeht, geht die Menümusik automatisch in das Stück der Arena über. Der Regler unter **Einstellungen → Musik** ändert nur die Musiklautstärke von 0 bis 100 %.
+- Wir haben 31 Figuren überarbeitet, darunter alle sechs Helden. Beim Laufen setzen die Truppen die Füße ruhiger auf.
+- Beim Sternregen der Silberbögen siehst du die einzelnen Pfeile einschlagen. Wenn die Schildkröte ihre Gruppe schützt, fliegen Schuppen von ihrem Panzer zu den Verbündeten.
+- Acht Kampfgeräusche klingen klarer. Der Brunnen in der Mitte ist etwas leiser.
+- Für jede der [50 Gaben](#gaben) gibt es einen zusätzlichen Hinweis. Du kannst ihn vor der Wahl mit der Maus oder dem Steuerkreuz aufrufen und später im Kampf nachlesen.
+- Im [Rangspiel](#rangspiel) markieren Lorbeerzweige deinen Rang unter den sechs überarbeiteten Abzeichen. Die Leiste darunter zeigt deinen Fortschritt bis zum nächsten Rang.
 
 ## Beim ersten Start
 
@@ -25,14 +26,14 @@ Windows merkt sich die Freigabe für dein Konto auf diesem PC. Ist die Zeit abge
 
 Der Launcher hat keine Windows-Herausgebersignatur. Verwende nur den Download von dieser Seite. Bei Zweifeln frag vor dem Öffnen den Gastgeber.
 
-## Auf 0.3.0 aktualisieren
+## Auf 0.3.1 aktualisieren
 
-Die Versionszeile zeigt die **Spielversion**. Der Gast-Launcher für 0.3.0 hat die Dateiversion **0.2.2.0**. Deine Freigabe bleibt auf demselben PC im selben Windows-Konto gültig, solange der Gastgeber den Familienschlüssel beibehält.
+Die Versionszeile zeigt die **Spielversion**. Der Gast-Launcher behält die Dateiversion **0.2.2.0**. Deine Freigabe bleibt auf demselben PC im selben Windows-Konto gültig, solange der Gastgeber den Familienschlüssel beibehält.
 
-1. Beendet die Partie und schließt das Spiel. Öffnet die Launcher neu oder klickt auf die Versionszeile.
-2. Im Gast-Launcher **0.2.0** oder **0.2.1** wählst du nach der Freigabe **Aktualisieren**. Der neue Launcher startet und lädt das Spielupdate automatisch. Bei älteren Versionen lädst du die EXE über den Link oben neu herunter.
-3. Wartet, bis beide PCs **Version 0.3.0** und **Spielen** anzeigen. Schließt dann beide Launcher. Der Gastgeber aktualisiert seinen Launcher und den Spielserver separat.
-4. Öffnet die Launcher wieder. Sobald auf dem Gastgeber-PC **Gastgeber online** erscheint, wählt ihr beide **Spielen**.
+1. Beendet die Partie und schließt das Spiel. Öffnet die Launcher neu oder klickt auf die Versionszeile. Der Gast-Launcher **0.2.2** lädt das Spielupdate automatisch.
+2. Im Gast-Launcher **0.2.0** oder **0.2.1** wählst du nach der Freigabe **Aktualisieren**. Der neue Launcher startet und lädt das Spielupdate. Bei älteren Versionen lädst du die EXE über den Link oben neu herunter.
+3. Wartet, bis beide PCs **Version 0.3.1** und **Spielen** anzeigen. Der Gastgeber lässt den privaten Spielserver online.
+4. Sobald auf dem Gastgeber-PC **Gastgeber online** erscheint, wählt ihr beide **Spielen**.
 
 ### Steam Deck
 
@@ -52,15 +53,15 @@ Klicke auf **Spielen**. Im Hauptmenü wählst du dein Volk per Klick oder mit **
 
 Öffnet beide im Hauptmenü oben rechts **Rangspiel** oder drückt **R**. Wählt dann **Rangspiel suchen** oder drückt **Enter**. Wenn einer von euch stattdessen **Duell suchen** wählt, landet ihr in getrennten Warteschlangen.
 
-Du beginnst mit **0 Rangpunkten (RP)** in Bronze. Ein Sieg bringt **25 RP**, eine Niederlage kostet **15 RP**. Dein Stand fällt nie unter null. Bei einem Unentschieden bleibt er gleich. Nach der Partie siehst du dein Abzeichen und die Änderung deiner RP.
+Du beginnst mit **0 Rangpunkten (RP)** in Bronze. Ein Sieg bringt **25 RP**, eine Niederlage kostet **15 RP**. Dein Stand fällt nie unter null. Bei einem Unentschieden, im normalen Duell und im Training bleibt er gleich. Nach einem gewerteten Duell zeigt der Kampfbericht dein Abzeichen, die Änderung deiner RP und einen möglichen Auf- oder Abstieg.
 
 Alle 100 RP erreichst du den nächsten Rang. Auf **Bronze** folgen **Silber**, **Gold**, **Smaragd**, **Amethyst** und ab 500 RP **Phönix**.
 
-Fehlt **Rangspiel**, prüft die [Versionen](#auf-030-aktualisieren) und startet das Spiel über die Windows-Launcher. Ist die Wertung beim Gastgeber vorübergehend nicht verfügbar, könnt ihr ein normales Duell spielen.
+Fehlt **Rangspiel**, prüft die [Versionen](#auf-031-aktualisieren) und startet das Spiel über die Windows-Launcher. Ist die Wertung beim Gastgeber vorübergehend nicht verfügbar, könnt ihr ein normales Duell spielen.
 
 ## Karte und Draft
 
-Im Duell und im Training lost der Server zuerst die Karte aus. Beide Seiten sehen dieselben Kartenbilder. Nach vier Sekunden beginnt der Draft.
+Im Duell und im Training lost der Server zuerst die Karte aus. Beide Seiten sehen dieselben Kartenbilder. Nach vier Sekunden beginnt der Draft. Zu den möglichen Truppen gehören die 14 Kreaturen des **Bestiariums**. Der Silberluchs schlägt zweimal zu. Die Rubinkobra heilt sich mit jedem Biss.
 
 | Karte | Wege von oben nach unten |
 | --- | --- |
@@ -87,6 +88,8 @@ Unten im Shop siehst du drei Gruppen mit je drei Porträts. Innerhalb jeder Stuf
 Ein gesperrtes Porträt führt dich zum **Haupthaus**. Erst wenn du den Ausbau bestätigst, gibst du Gold aus. Jeden verfügbaren Trupp kannst du mehrmals kaufen, solange Gold und Plätze reichen.
 
 Auf **Reifklamm** und **Sonnenklamm** wählst du den Weg **vor dem Kauf**. Klicke unten links auf den Wegnamen oder wechsle mit **Q / E**. Der Stern markiert deine Auswahl, anfangs den Hauptweg. Jeder Trupp bleibt in allen Wellen auf seinem Weg. Ein Wechsel gilt nur für neue Käufe. Helden nehmen immer den Hauptweg. Ein Klick auf die Minikarte bewegt die Kamera.
+
+Auf umkämpften **Seitenbrücken** rücken Nahkämpfer nebeneinander vor, wenn genug Platz ist.
 
 ## Die erste Welle
 
@@ -127,9 +130,11 @@ Drücke **H**, dann **1–3**, um einen Helden deines Volkes anzuwerben. Der ers
 
 ## Gaben
 
-Nach **3 und 7 Spielminuten** pausiert der Kampf. Beide Seiten sehen dieselben drei Gaben. Wählt per Klick oder mit **1–3** je eine davon. Sobald beide gewählt haben, geht es weiter. Wer nach 30 Sekunden noch keine Gabe gewählt hat, erhält eine zufällige. Das gilt auch im Training.
+Nach **3 und 7 Spielminuten** pausiert der Kampf. Beide Seiten sehen dieselben drei Gaben. Für die Wahl hast du jeweils **30 Sekunden**.
 
-Jede der **50 Gaben** hat ein eigenes Siegel. Neben der Minikarte findest du die Siegel deiner gewählten Gaben. Zeige auf ein Siegel, um ab der ersten Auslösung den Zähler zu sehen. Ein Klick öffnet deine Karten, während der Kampf weiterläuft.
+1. Zeige mit der Maus auf eine Karte oder drücke auf dem **Steuerkreuz ← / →**. Unter den drei Karten erscheinen der Name der markierten Gabe und ein Hinweis zu ihrer Wirkung. Beim zweiten Angebot siehst du dort deine erste Gabe, solange du auf keine Karte zeigst.
+2. Wähle per Klick oder mit den Tasten **1–3**. Am Gamepad bestätigst du mit **A**. Sobald beide gewählt haben, geht es weiter. Wer die Zeit verstreichen lässt, erhält eine zufällige Gabe, auch im Training.
+3. Zeige im Kampf auf ein Siegel rechts neben der Minikarte. Dort siehst du Wirkung, Hinweis und ab der ersten Auslösung den Zähler. Ein Klick oder **A** am Gamepad öffnet **Deine Gaben**. Unter jeder Karte steht ihr Hinweis. Der Kampf läuft weiter. Mit **Esc** oder **B** schließt du die Übersicht.
 
 - **Brückenblitz** springt von einem getroffenen Gegner in der Brückenmitte auf bis zu drei weitere Feinde über. Die ganze Kette zählt als eine Auslösung.
 - **Steinschlag** trifft nach zwei Sekunden dieselbe Stelle erneut. Risse im Boden zeigen dir, wo der zweite Einschlag droht.
@@ -187,6 +192,8 @@ Lass **View** los, bevor du mit **A** einen Trupp oder mit **X** eine Ausbildung
 | **Esc** | Ein Fenster schließen oder im Kampf die Rückfrage zum Aufgeben öffnen |
 
 Unter **Einstellungen → 3D-Auflösung** kannst du die Renderauflösung der Spielwelt senken. Die Oberfläche bleibt in voller Auflösung.
+
+Unter **Einstellungen → Musik** regelst du nur die Musiklautstärke von 0 bis 100 %. Sobald die Karte feststeht, geht die Menümusik in das Stück der jeweiligen Arena über.
 
 ## Sieg und Niederlage
 
