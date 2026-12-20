@@ -1,51 +1,45 @@
-# AXIOM · 0.2.11 für Windows
+# AXIOM für Windows · 0.3.0 „Bestiarium“
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
-Der Launcher lädt die jeweils freigegebene Spielversion. Prüfe vor dem [Umstieg auf 0.2.11](#auf-0211-aktualisieren) die Versionszeile.
+Der Launcher lädt die zuletzt freigegebene Spielversion. Diese Anleitung beschreibt **0.3.0** und die [Schritte zum Aktualisieren](#auf-030-aktualisieren).
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du wirbst Truppen an und stellst sie auf. Sie kämpfen in jeder Welle selbstständig. Zerstöre das gegnerische Tor, um zu gewinnen.
 
-**Neu in 0.2.11**
-
-- Halte am Gamepad [**View**](#schnellbefehle-mit-view) gedrückt. Unter dem Porträt steht der Name der Ultimate. Bei **X** siehst du, wie lange sie noch abklingt. Scheitert ein Einsatz, verschwindet die Meldung beim Heldenwechsel.
-- Stecken Einheiten auf dem **Nordweg** oder **Südweg** in einer Kurve fest, können sie nach kurzem Warten ein Stück zurückgehen. So suchen sie auf ihrem eigenen Weg Platz zum Weiterlaufen.
-
-**Rückblick auf 0.2.10**
-
-- Halte im Kampf **View** für [zehn Schnellbefehle](#schnellbefehle-mit-view). Im [Armeeplaner](#gamepad) brichst du das Verschieben mit **B** ab. Mit **X** kaufst du die Ausbildung des ausgewählten Trupps.
-- **18 neue Kampfgeräusche** machen einzelne Aktionen hörbar. Reißt die Hakenlanze einen Schild weg, rasselt die Kette. Beim Quellhüter hörst du, wie die Heilung zum nächsten Verbündeten springt.
-- **Lyra** kann mit Mondquell noch beim Auslösen zu einem verwundeten Verbündeten wechseln. Der Zauber überspringt eigene Trugbilder. Nach ihren Zaubern kehren Lyra, Orin, Vaela und Kora ohne die bisherige kurze Pause in die Ausgangshaltung zurück.
-- Bei einer **Wiederverbindung** zur laufenden Partie bleiben die ausgeloste Karte, deine bestätigten Pakete und die Wege deiner gekauften Truppen erhalten.
-
 Für Duelle und Training über den Windows-Launcher brauchst du Internet und die Freigabe des Gastgebers. Sein PC muss online bleiben. Lasst beide Launcher bis zum Spielende geöffnet.
+
+**Neu in 0.3.0**
+
+- Das **Bestiarium** bringt 14 Kreaturen in den [Draft](#karte-und-draft). Der Silberluchs schlägt zweimal zu. Die Rubinkobra heilt sich mit jedem Biss.
+- Im [Rangspiel](#rangspiel) kämpft ihr um Rangpunkte. Im normalen Duell und im Training bleibt euer Punktestand gleich.
+- Auf umkämpften **Seitenbrücken** rücken Nahkämpfer nebeneinander vor, wenn genug Platz ist. Der Lichtträger kann mit **Mondorbit** beide Flanken schützen.
+- **Vier Musikstücke** begleiten dich im Spiel, eins fürs Hauptmenü und eins pro Arena. Sobald die Karte feststeht, geht die Menümusik automatisch in das Stück der Arena über. Der Regler unter **Einstellungen → Musik** ändert nur die Musiklautstärke von 0 bis 100 %.
 
 ## Beim ersten Start
 
 1. Öffne **AXIOM-Launcher.exe** und klicke auf **Installieren**. Hast du bereits Zugriff, wähle danach **Spielen**.
-2. Sind beide Launcher online, klicke einmal auf **Zugriff anfragen**. Sieht der Gastgeber kein Fenster, klickt er auf **Anfrage prüfen**.
+2. Fehlt dir die Freigabe, klicke auf **Zugriff anfragen**, sobald beide Launcher online sind. Sieht der Gastgeber kein Fenster, klickt er auf **Anfrage prüfen**.
 3. Vergleicht innerhalb von zwei Minuten im direkten Gespräch das Siegel, den Namen und alle vier Zeichenblöcke. Nur wenn die Anfrage von dir kommt und alles übereinstimmt, wählt der Gastgeber **Freigeben**. Sonst wählt er **Ablehnen**.
 
 Windows merkt sich die Freigabe für dein Konto auf diesem PC. Ist die Zeit abgelaufen, klicke auf **Erneut versuchen**. Vergleicht anschließend das neue Siegel.
 
 Der Launcher hat keine Windows-Herausgebersignatur. Verwende nur den Download von dieser Seite. Bei Zweifeln frag vor dem Öffnen den Gastgeber.
 
-## Auf 0.2.11 aktualisieren
+## Auf 0.3.0 aktualisieren
 
-Der **Gast-Launcher bleibt auf 0.2.1**. Die Versionszeile zeigt die Spielversion. Eure Freigabe bleibt gültig.
+Die Versionszeile zeigt die **Spielversion**. Der Gast-Launcher für 0.3.0 hat die Dateiversion **0.2.2.0**. Deine Freigabe bleibt auf demselben PC im selben Windows-Konto gültig, solange der Gastgeber den Familienschlüssel beibehält.
 
-1. Beendet die Partie und schließt das Spiel. Öffnet beide Launcher neu oder klickt auf die Versionszeile. Sobald das Update freigegeben ist, lädt der Launcher es automatisch.
-2. Wartet, bis beide PCs **Version 0.2.11** und **Spielen** anzeigen. Steht dort noch **0.2.10**, behaltet vorerst den bisherigen Server.
-3. Erst jetzt schließt der Gastgeber seinen Launcher, beendet den Spielserver und aktualisiert ihn separat auf 0.2.11. Danach öffnet er seinen Launcher wieder und wählt bei Bedarf **Server neu starten**. Einen separat gestarteten Server startet er selbst neu. Sobald **Gastgeber online** erscheint, könnt ihr spielen.
-
-Im Gast-Launcher **0.2.0** wählst du zuerst **Aktualisieren**. Hast du noch **0.1.0**, schließe ihn und lade die EXE über den Link oben herunter.
+1. Beendet die Partie und schließt das Spiel. Öffnet die Launcher neu oder klickt auf die Versionszeile.
+2. Im Gast-Launcher **0.2.0** oder **0.2.1** wählst du nach der Freigabe **Aktualisieren**. Der neue Launcher startet und lädt das Spielupdate automatisch. Bei älteren Versionen lädst du die EXE über den Link oben neu herunter.
+3. Wartet, bis beide PCs **Version 0.3.0** und **Spielen** anzeigen. Schließt dann beide Launcher. Der Gastgeber aktualisiert seinen Launcher und den Spielserver separat.
+4. Öffnet die Launcher wieder. Sobald auf dem Gastgeber-PC **Gastgeber online** erscheint, wählt ihr beide **Spielen**.
 
 ### Steam Deck
 
-Das separate Deck-Paket für **0.2.11** enthält die Windows-Version mit einem eigenen Startprogramm. Auf einem Steam Deck OLED startete 0.2.11 unter Proton 11 in 1280 × 800 und verband sich mit dem lokalen Trainingsserver. Folge für den neuen Stand der beiliegenden Anleitung. Entpacke die portable Fassung in einen eigenen Ordner und füge **AxiomDeck.exe** als Steam-fremdes Spiel hinzu. Wähle eine stabile Proton-Version und in Steam Input das Gamepad-Layout.
+Das Steam Deck verwendet ein separates Paket mit eigenem Startprogramm. Folge der beiliegenden Anleitung. Entpacke die portable Fassung in einen eigenen Ordner und füge **AxiomDeck.exe** als Steam-fremdes Spiel hinzu. Wähle eine stabile Proton-Version und in Steam Input das Gamepad-Layout.
 
 - **Lokales Training** startet mit leeren Startoptionen.
-- **Für ein Duell** brauchst du Internet und ein Paket mit Online-Freigabe. Auf dem Deck und beim Gastgeber muss dieselbe Spielversion laufen. Steigt der Gastgeber auf **0.2.11** um, brauchst du auch auf dem Deck ein Paket für **0.2.11**. Trage als einzige Startoption `-Online` ein. Gib den Zugangscode ausschließlich im Verbindungsfenster ein.
+- **Für ein Duell** brauchst du Internet und ein Paket mit Online-Freigabe für dieselbe Spielversion wie beim Gastgeber. Trage als einzige Startoption `-Online` ein. Gib den Zugangscode ausschließlich im Verbindungsfenster ein.
 
 ## Duell oder Training
 
@@ -53,6 +47,16 @@ Klicke auf **Spielen**. Im Hauptmenü wählst du dein Volk per Klick oder mit **
 
 - **Zu zweit** klickt ihr beide auf **Duell suchen** oder drückt **Enter**. Mit **Esc** brichst du die Suche ab. Wünscht ihr dasselbe Volk, erhält der zweite Spieler das andere.
 - **Allein** klickst du auf **Training** oder drückst **T**. Mit den Pfeilen neben **Training** oder mit **B** wechselst du vorher den Gegner. **Ausgewogen** eignet sich zum Einstieg. **Ansturm** greift früh an, **Wirtschaft** setzt auf Arbeiter und **Verteidigung** sichert die Front. Bei **Überraschung** entscheidet das Los.
+
+## Rangspiel
+
+Öffnet beide im Hauptmenü oben rechts **Rangspiel** oder drückt **R**. Wählt dann **Rangspiel suchen** oder drückt **Enter**. Wenn einer von euch stattdessen **Duell suchen** wählt, landet ihr in getrennten Warteschlangen.
+
+Du beginnst mit **0 Rangpunkten (RP)** in Bronze. Ein Sieg bringt **25 RP**, eine Niederlage kostet **15 RP**. Dein Stand fällt nie unter null. Bei einem Unentschieden bleibt er gleich. Nach der Partie siehst du dein Abzeichen und die Änderung deiner RP.
+
+Alle 100 RP erreichst du den nächsten Rang. Auf **Bronze** folgen **Silber**, **Gold**, **Smaragd**, **Amethyst** und ab 500 RP **Phönix**.
+
+Fehlt **Rangspiel**, prüft die [Versionen](#auf-030-aktualisieren) und startet das Spiel über die Windows-Launcher. Ist die Wertung beim Gastgeber vorübergehend nicht verfügbar, könnt ihr ein normales Duell spielen.
 
 ## Karte und Draft
 
@@ -101,10 +105,13 @@ Mit **U**, dann **W** wirbst du einen Minenarbeiter an. Der erste kostet **100 G
 
 Deine **Goldmine** hat anfangs **einen Arbeitsplatz**. Mit dem Haupthaus auf **Stufe II** hast du **drei Arbeitsplätze**, auf **Stufe III** sechs. Auch deine Siedlung hinter dem Tor wächst mit jedem Ausbau des Haupthauses. **Angriff** und **Rüstung** kannst du bis zur Stufe des Haupthauses ausbauen. Sie wirken ab der nächsten Welle.
 
-Ein **Stern am Shopporträt** zeigt die nächste Ausbildung an. Leuchtet er hell, kaufst du sie mit **Rechtsklick** oder **Umschalt + 1–9**. Nimm die Ziffer am Porträt. Ein bronzefarbener Stern bedeutet, dass noch Gold fehlt. Du kannst auch im **Armeeplaner** eine Einheit anklicken und **Ausbilden** wählen. Die Ausbildung wirkt sofort auf alle vorhandenen und künftigen Truppen dieser Art.
+Ein **Stern am Shopporträt** zeigt die nächste Ausbildung an. Leuchtet er hell, kaufst du sie mit **Rechtsklick** oder **Umschalt + 1–9**. Nimm die Ziffer am Porträt. Ein bronzefarbener Stern bedeutet, dass noch Gold fehlt.
 
-- **Quellhüter** heilen mit der ersten Ausbildung bis zu drei Verbündete nacheinander. Mit der zweiten springt die Heilung auf eine vierte Einheit und löst Flüche.
-- Mit **Magiefokus** ruft der **Glutrufer** bei einem Treffer einen Meteor herab, wenn mindestens zwei Gegner im Zielkreis stehen. Das geht alle acht Sekunden. Nach der zweiten Ausbildung können zwei getrennte Gruppen getroffen werden. Jeder Gegner erleidet nur einen Meteortreffer.
+Im **Armeeplaner** kannst du die Ausbildung selbst wählen. Klicke auf eine Einheit und dann neben **Spezialisierung** oder **Klasse** auf **Kaufen**. Die Spezialisierung gilt für diesen Truppentyp, die Klassenausbildung für alle passenden Truppentypen. Beide wirken sofort und gelten auch für spätere Wellen.
+
+- Mit **Mondorbit** schützt der **Lichtträger** auf jeder Seite den äußersten Verbündeten in sechs Metern Reichweite für vier Sekunden. Von dort trifft ein Mondstrahl den nächsten Gegner im Umkreis von sechs Metern.
+- Der **Quellhirsch** heilt bei jedem dritten Geweihstoß bis zu zwei Verbündete. Mit **Schildwall** springt die Heilung auf einen dritten Verbündeten über.
+- Mit **Magiefokus** ruft der **Glutrufer** bei einem Treffer einen Meteor herab, wenn mindestens zwei Gegner im Zielkreis stehen. Das geht alle acht Sekunden. Nach der zweiten Klassenausbildung kann er zwei getrennte Gruppen treffen. Jeder Gegner erleidet nur einen Meteortreffer.
 
 **Drachen** fliegen auch ohne Ausbildung über eigenes und gegnerisches Fußvolk hinweg. Nahkämpfer können sie in Reichweite treffen. Mit der passenden Ausbildung hinterlässt der **Aschedrache** beim Überflug eine brennende Spur. Der **Eisdrache** steigt mit **Eissturz** auf und lässt bis zu drei Eisspeere auf die gegnerische Formation fallen.
 
@@ -183,9 +190,9 @@ Unter **Einstellungen → 3D-Auflösung** kannst du die Renderauflösung der Spi
 
 ## Sieg und Niederlage
 
-Alle Wege führen zum selben Turm und Tor. Zerstöre zuerst den Turm, dann das Tor. Der Turm verursacht **55 Grundschaden** pro Schuss, das Tor **64**. Ab **12:00** nehmen beide Tore doppelten Schaden. Für den Bonus zählt der Zeitpunkt des Treffers.
+Alle Wege führen zum selben Turm und Tor. Zerstöre zuerst den Turm, dann das Tor. Der Turm verursacht **55 Grundschaden** pro Schuss, das Tor **64**. Nach **12 Spielminuten** nehmen beide Tore doppelten Schaden. Für den Bonus zählt der Zeitpunkt des Treffers.
 
-Um **16:52** startet die **41. und letzte Welle**. Danach bleiben höchstens 68 Sekunden. Aufstellung, Truppenkauf, Verkauf und Ausbau sind abgeschlossen. Die Leiste unten zeigt, welche Überlebenden du noch ausbilden kannst. Wähle ein Porträt und bestätige im Armeeplaner. Du kannst weiterhin Helden anwerben und Fähigkeiten einsetzen. Gefallene Helden kehren jetzt nicht mehr zurück.
+Nach **16 Minuten und 52 Sekunden** startet die **41. und letzte Welle**. Danach bleiben höchstens 68 Sekunden. Aufstellung, Truppenkauf, Verkauf und Ausbau sind abgeschlossen. Die Leiste unten zeigt, welche Überlebenden du noch ausbilden kannst. Wähle ein Porträt und bestätige im Armeeplaner. Du kannst weiterhin Helden anwerben und Fähigkeiten einsetzen. Gefallene Helden kehren jetzt nicht mehr zurück.
 
 Stehen nach **18 Spielminuten** beide Tore, gewinnt die Seite, deren Tor mehr Trefferpunkte hat. Bei Gleichstand entscheiden die Trefferpunkte der Türme. Sind auch diese gleich oder fallen beide Tore gleichzeitig, endet die Partie unentschieden.
 

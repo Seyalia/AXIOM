@@ -1,5 +1,5 @@
-AXIOM 0.2.11 für Windows – Soundeffekte mit elevenlabs.io
-========================================================
+AXIOM 0.3.0 für Windows – Soundeffekte mit elevenlabs.io
+=======================================================
 
 Bedingungen für die private Nutzung
 
@@ -30,7 +30,9 @@ Rechte aus diesen Lizenzen bleiben unberührt.
 Mitwirkende und Werkzeuge
 
 Die Figuren und Teile der Gebäude entstanden mit Tripo Studio. Die Modelle
-wurden in Blender bearbeitet und animiert. Teile der Wachbewegungen stammen
+wurden in Blender bearbeitet und animiert. Die 14 Kreaturen aus dem
+Bestiarium wurden in Blender modelliert, bemalt und animiert.
+Teile der Wachbewegungen stammen
 aus Tripo Studio. In Blender entstanden auch die Brücken, Pflanzen und
 Felsformationen auf Sternenfurt, Reifklamm und Sonnenklamm.
 
@@ -39,7 +41,8 @@ und Truppen, die Menühintergründe, die Schiefertextur und die Kartenbilder
 für Sternenfurt, Reifklamm und Sonnenklamm. Mit ImageGen entstanden auch
 die Bediensymbole, die Symbole für Fähigkeiten und Ausbau sowie die Zeichen
 für 50 Gaben und zwei Schmuckzeichen. Für AXIOM wurden diese Motive auf
-28 Symbolbögen verteilt.
+28 Symbolbögen verteilt. Dazu kommen die Rangabzeichen und die beiden
+eigenständigen Symbole für Musik und 3D-Auflösung.
 Wappen, Wortmarke und Verzierungen sind eigene Vektorzeichnungen für AXIOM.
 
 Eigene Materialien berechnen die Steinplatten, die Strömung und die
@@ -53,7 +56,9 @@ Unreal-Engine-Vorlagen Third Person und Top Down zum Einsatz.
 
 Für die Kampfgeräusche wurden Klänge von ElevenLabs (https://elevenlabs.io)
 mit synthetisch erzeugten Geräuschen kombiniert. Schnitt und Mischung
-erfolgten lokal mit Python und FFmpeg.
+erfolgten lokal mit Python und FFmpeg. Die vier Musikstücke für das
+Hauptmenü, Sternenfurt, Reifklamm und Sonnenklamm wurden für diese
+Fassung separat in der Lautstärke abgestimmt.
 
 AXIOM uses Unreal® Engine. Unreal® is a trademark or registered
 trademark of Epic Games, Inc. in the United States of America and elsewhere.
