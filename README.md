@@ -2,22 +2,21 @@
 
 **[AXIOM-Launcher für Windows herunterladen (64 Bit)](https://github.com/Seyalia/AXIOM/releases/latest/download/AXIOM-Launcher.exe)**
 
-Diese Anleitung beschreibt **AXIOM 0.3.4**. Der Windows-Launcher lädt die zuletzt freigegebene Spielversion.
+Diese Anleitung beschreibt **AXIOM 0.3.5**. Der Windows-Launcher lädt die zuletzt freigegebene Spielversion.
 
-[Neu in 0.3.4](#neu-in-034) · [Erster Start](#beim-ersten-start) · [Windows-Update](#auf-034-aktualisieren) · [Steam Deck](#steam-deck) · [Die erste Welle](#die-erste-welle)
+[Neu in 0.3.5](#neu-in-035) · [Erster Start](#beim-ersten-start) · [Windows-Update](#auf-035-aktualisieren) · [Steam Deck](#steam-deck) · [Die erste Welle](#die-erste-welle)
 
 Führe die **Mondwacht** oder den **Glutbund** ins Duell. Du wirbst Truppen an und stellst sie auf. Sie kämpfen in jeder Welle selbstständig. Zerstöre das gegnerische Tor, um zu gewinnen.
 
 Für Duelle und Training über den Windows-Launcher brauchst du Internet und die Freigabe des Gastgebers. Sein PC muss online bleiben. Lasst beide Launcher bis zum Spielende geöffnet. Auf dem **Steam Deck** kannst du auch **offline trainieren**.
 
-## Neu in 0.3.4
+## Neu in 0.3.5
 
-- **[Ausbildungen](#ausbau-und-ausbildung)** schalten Fähigkeiten frei. Der pauschale Bonus auf Angriff und maximale Trefferpunkte (TP) entfällt. In der Schmiede verbesserst du mit **Angriff** den Grundschaden und mit **Rüstung** die TP.
-- Der **Glutrufer II** lernt [Meteor und Feuerfeld](#meteor-und-feuerfeld). Der Meteor trifft eine Gegnergruppe. Mit Feuerfeld brennt die Einschlagstelle drei Sekunden lang. Die Spezialisierung **Kometenschweif** bleibt optional.
-- Beim **Doppelschuss** trifft der zweite Pfeil einen weiteren Gegner für **100 % Angriffsschaden**. Der **Gabelblitz** des Sturmorakels trifft bis zu vier weitere Gegner für je **90 % Angriffsschaden**.
-- Die Kartenauslosung zeigt das Wappen in höherer Auflösung. Im kompakteren **[Draft](#karte-und-draft)** vergleichst du Truppen und Goldpreise aller drei Pakete nebeneinander.
-- Die **Stofffarben** zeigen auch bei gleicher Truppenwahl, wer zu wem gehört. Deine Truppen tragen **Blau und Mint**, die deines Gegners **Korallrot**. Das gilt für beide Völker.
-- Zwei neue animierte Wappen zeigen [Sieg und Niederlage](#sieg-und-niederlage). Du siehst sie auch im Kampfbericht.
+- Schick **Mondklinge und Schildkröte** gemeinsam auf den Hauptweg. Nach dem ersten Gegentreffer schützt die Wacht beide mit einem Schild. Schon bei der Paketwahl zeigen fünf Symbole, welche Truppen zusammen [Partnerboni](#partnerboni) auslösen können.
+- Über die [Rangliste](#rangliste-und-profil) kannst du öffentliche Rangprofile öffnen. Deine letzten 30 Partien beim Gastgeber findest du unter **Mein Profil**. Für das lokale Training auf dem Deck gibt es einen eigenen [Trainingsverlauf](#trainingsverlauf).
+- Im [Schlachtbericht](#schlachtberichte) vergleichst du beide Armeen am Ende der Partie und siehst, wie oft jeder Partnerbonus ausgelöst hat.
+- Hat ein Kämpfer weniger als die Hälfte seiner Trefferpunkte (TP), siehst du Verletzungsspuren. Bei schweren Wunden ändert sich auch seine Haltung. Beim Heilen verschwinden die Spuren wieder. Alle 42 Truppentypen und sechs Helden haben eine eigene Todesanimation.
+- Risse, lose Ziegel und Rauch zeigen Schäden an Türmen und Hauptgebäuden. Über die Sternenfurt ziehen Regenschauer, durch die Reifklamm wehen Schneeböen und in der Sonnenklamm wirbelt goldener Staub auf.
 
 ## Beim ersten Start
 
@@ -29,20 +28,20 @@ Windows merkt sich die Freigabe für dein Konto auf diesem PC. Ist die Zeit abge
 
 Der Launcher hat keine Windows-Herausgebersignatur. Verwende nur den Download von dieser Seite. Bei Zweifeln frag vor dem Öffnen den Gastgeber.
 
-## Auf 0.3.4 aktualisieren
+## Auf 0.3.5 aktualisieren
 
-Für Duelle und das Training unter Windows muss der Gastgeber seinen **privaten Spielserver separat auf 0.3.4 aktualisieren**. Die automatischen Spielupdates der Launcher lassen den Server unverändert.
+Für Duelle und das Training unter Windows muss der Gastgeber seinen **privaten Spielserver separat auf 0.3.5 aktualisieren**. Die automatischen Spielupdates der Launcher lassen den Server unverändert.
 
 Die Versionszeile zeigt die **Spielversion**. Der Gast-Launcher behält die Dateiversion **0.2.2.0**. Deine Freigabe bleibt auf demselben PC im selben Windows-Konto gültig, solange der Gastgeber den Familienschlüssel beibehält.
 
 1. Beendet die Partie und schließt das Spiel. Öffnet die Launcher neu oder klickt auf die Versionszeile. Der Gast-Launcher **0.2.2** lädt das Spielupdate automatisch.
 2. Im Gast-Launcher **0.2.0** oder **0.2.1** wählst du **Aktualisieren**. Der neue Launcher startet und lädt das Spielupdate. Bei älteren Versionen lädst du die EXE über den Link oben neu herunter.
-3. Wartet, bis beide PCs **Version 0.3.4** und **Spielen** anzeigen. Der Gastgeber lässt den aktualisierten Spielserver online.
+3. Wartet, bis beide PCs **Version 0.3.5** und **Spielen** anzeigen. Der Gastgeber lässt den aktualisierten Spielserver online.
 4. Sobald auf dem Gastgeber-PC **Gastgeber online** erscheint, wählt ihr beide **Spielen**.
 
 ## Steam Deck
 
-Verbinde dein Deck mit dem Internet und starte **AXIOM über deinen bisherigen Steam-Eintrag**. Der Deck-Starter lädt **0.3.4 Revision 1** und die passenden Trainingsregeln automatisch. Du kannst den Starter aus **0.3.2 Revision 2** weiterverwenden. Deine Einstellungen bleiben erhalten. Die Datei `AXIOM-Deck.json` verarbeitet der Starter selbst.
+Verbinde dein Deck mit dem Internet und starte **AXIOM über deinen bisherigen Steam-Eintrag**. Nach der Freigabe lädt der Deck-Starter **0.3.5 Revision 1** und die passenden Trainingsregeln automatisch. Du kannst den Starter aus **0.3.2 Revision 2** weiterverwenden. Deine Einstellungen bleiben erhalten. Die Datei `AXIOM-Deck.json` verarbeitet der Starter selbst.
 
 Bei jedem Start sucht AXIOM auf GitHub nach einer neueren freigegebenen Spielversion und prüft die Signaturen der Downloads. Mit **Jetzt spielen** überspringst du den Download für diesen Start. Wenn der Download oder die Prüfung fehlschlägt, verwendet der Starter die letzte geprüfte lokale Version oder die Basisinstallation.
 
@@ -62,11 +61,36 @@ Klicke auf **Spielen**. Im Hauptmenü wählst du dein Volk per Klick oder mit **
 
 Öffnet beide im Hauptmenü oben rechts **Rangspiel** oder drückt **R**. Wählt dann **Rangspiel suchen** oder drückt **Enter**. Wenn einer von euch stattdessen **Duell suchen** wählt, landet ihr in getrennten Warteschlangen.
 
-Du beginnst mit **0 Rangpunkten (RP)** in Bronze. Ein Sieg bringt **25 RP**, eine Niederlage kostet **15 RP**. Dein Stand fällt nie unter null. Bei einem Unentschieden, im normalen Duell und im Training bleibt er gleich. Nach einem gewerteten Duell zeigt der Kampfbericht dein Abzeichen, die Änderung deiner RP und einen möglichen Auf- oder Abstieg.
+Du beginnst mit **0 Rangpunkten (RP)** in Bronze. Ein Sieg bringt **25 RP**, eine Niederlage kostet bis zu **15 RP**. Dein Stand fällt nie unter null. Bei einem Unentschieden, im normalen Duell und im Training bleibt er gleich. Nach einem gewerteten Duell zeigt der Kampfbericht dein Abzeichen, die Änderung deiner RP und einen möglichen Auf- oder Abstieg.
 
 Alle 100 RP erreichst du den nächsten Rang. Auf **Bronze** folgen **Silber**, **Gold**, **Smaragd**, **Amethyst** und ab 500 RP **Phönix**.
 
-Fehlt **Rangspiel**, prüft die [Versionen](#auf-034-aktualisieren). Startet das Spiel unter Windows über den Launcher und auf dem [Steam Deck](#steam-deck) mit `-Online`. Im lokalen Training ist die Rangliste geschlossen. Ist die Wertung beim Gastgeber vorübergehend nicht verfügbar, könnt ihr ein normales Duell spielen.
+Fehlt **Rangspiel**, prüft die [Versionen](#auf-035-aktualisieren). Startet das Spiel unter Windows über den Launcher und auf dem [Steam Deck](#steam-deck) mit `-Online`. Im lokalen Training ist die Rangliste geschlossen. Ist die Wertung beim Gastgeber vorübergehend nicht verfügbar, könnt ihr ein normales Duell spielen.
+
+### Rangliste und Profil
+
+Drücke im Hauptmenü **R** und wähle **Rangliste**. Klicke auf ein Pseudonym, um das **öffentliche Rangprofil** zu öffnen. Die Spieler beim selben Gastgeber sehen dort Platz, Rang, Punktestand, Bestwert und Bilanz. Als häufigster Trupp zählt der Truppentyp, der in den Aufstellungen am Ende der Rangspiele am häufigsten vorkam.
+
+Unter **Mein Profil → Letzte Partien** findest du deine letzten **30 gespeicherten Partien** beim Gastgeber. Dazu zählen Rangspiele, normale Duelle und Training. **Nur du kannst deinen Verlauf öffnen.** Dein Gegner findet euer gemeinsames Duell in seinem eigenen Verlauf. Mit **Bild ↑ / ↓** blätterst du durch die Seiten.
+
+Deine bisherigen RP bleiben erhalten. [Schlachtberichte](#schlachtberichte) gibt es für Partien ab 0.3.5.
+
+## Trainingsverlauf
+
+Beim **lokalen Training auf dem Steam Deck** gehst du im Hauptmenü von **Training starten** mit dem Steuerkreuz einmal nach rechts und drückst **A**. Mit **L1 / R1** blätterst du durch die Seiten. Auf der Tastatur öffnet **R** den Trainingsverlauf.
+
+Die letzten **30 Trainingspartien** beider Völker bleiben zusammen auf dem Gerät. Das Deck lädt diese Berichte nicht in dein Onlineprofil hoch.
+
+Damit ein Training im jeweiligen Verlauf erscheint, musst du mindestens einmal etwas kaufen und bei Spielende noch verbunden sein. Das gilt auf dem Deck und beim Gastgeber. Eine Aufgabe zählt, ein bloßer Verbindungsabbruch nicht.
+
+## Schlachtberichte
+
+Wähle eine Partie in deinem Profil oder im Trainingsverlauf, um den **Schlachtbericht** zu öffnen. Links siehst du deine Armee, rechts die deines Gegners.
+
+- Die **Bilanz** fasst alle Wellen zusammen. Sie zeigt den Schaden an Truppen und Gebäuden getrennt an. An den Seiten siehst du die Helden und Gaben. Zeige auf **Partnerboni ausgelöst**, um die Zahlen für jedes Symbol zu sehen. Ein Blitz mit zwei Zielen zählt einmal.
+- Die **Aufstellung** zeigt beide Heere am Spielende. Zeige auf einen Trupp, um seine Wege, Partner und erlernten Fähigkeiten zu sehen.
+
+Mit **Q / E** oder den **Schultertasten** wechselst du zwischen beiden Ansichten. **Esc** oder **B** bringt dich zurück.
 
 ## Karte und Draft
 
@@ -86,6 +110,24 @@ Deine Wahl steht sofort fest und bleibt für den Gegner verborgen. Ihr dürft be
 
 Im **Duell** habt ihr **30 Sekunden pro Runde**. Sobald beide gewählt haben, geht es weiter. Wer die Zeit verstreichen lässt, erhält ein zufälliges Paket. Im **Training** kannst du dir für die Wahl beliebig viel Zeit nehmen. Die Spieluhr startet mit deinem ersten Kauf.
 
+## Partnerboni
+
+1. Achte im [Draft](#karte-und-draft) auf den **Goldring um das kleine Symbol** am Porträt. Er zeigt einen Partner im selben Paket oder in deiner bisherigen Auswahl an. Markiere einen Trupp, damit seine Partner aufleuchten. Schon nach der zweiten Wahl hast du mindestens ein mögliches Paar.
+2. Im Shop nennt **„Passt zu“** einen Partner. Kaufe zwei **verschiedene Truppentypen mit demselben Symbol** auf **demselben Weg**. Spätestens mit Haupthaus II kannst du in jeder vollständigen Auswahl ein Paar kaufen.
+3. Öffne mit **A** auf der Tastatur oder **Y** am Gamepad den Armeeplaner. **„Aktiv mit“** zeigt, wer beim nächsten Abmarsch ein Paar bildet. Zeige auf das Symbol, um die Wirkung nachzulesen.
+
+Für jeden der 42 Truppentypen gibt es einen **Einsatztipp**. Wähle im Armeeplaner einen Trupp aus und zeige auf sein Feld oder seine Angriffsbeschreibung. Der Tipp erscheint unten im Planer.
+
+Beide Partner müssen in derselben Welle mitmarschieren. Jeder Bonus kann auf jedem Weg **einmal pro Welle** für deine Armee auslösen. Zwei Mondklingen allein bilden kein Paar. Eine dritte Einheit mit demselben Symbol gibt keinen zusätzlichen Bonus. Helden, Beschwörungen und Trugbilder zählen nicht mit.
+
+| Symbol | Wirkung im Kampf |
+| --- | --- |
+| **Wacht** (Schild) | Nach dem ersten Gegentreffer erleiden bis zu zwei Partner vier Sekunden lang 25 % weniger Schaden. |
+| **Wildnis** (Pfote) | Fällt ein Partner auf die Hälfte seiner TP oder darunter, erhalten die beiden am stärksten verletzten Partner je bis zu 40 TP zurück. |
+| **Sturm** (Blitz) | Vom getroffenen Ziel springt ein Blitz auf bis zu zwei weitere Gegner im Umkreis von fünf Metern über. Jeder erleidet 24 Schaden. |
+| **Schatten** (Auge) | Der erste Treffer schwächt das Ziel und bis zu zwei weitere Gegner im Umkreis von fünf Metern. Sie verursachen vier Sekunden lang 25 % weniger Schaden. |
+| **Glut** (Flamme) | Der erste Treffer entzündet das Ziel. Es erleidet drei Sekunden lang 18 Schaden pro Sekunde. |
+
 ## Truppen kaufen und Wege wählen
 
 Unten im Shop siehst du drei Gruppen mit je drei Porträts. Innerhalb jeder Stufe steigen die Preise von links nach rechts. Klicke zum Kaufen auf ein Porträt oder drücke die zugehörige Taste **1–9**.
@@ -100,11 +142,16 @@ Ein gesperrtes Porträt führt dich zum **Haupthaus**. Erst wenn du den Ausbau b
 
 Auf **Reifklamm** und **Sonnenklamm** wählst du den Weg **vor dem Kauf**. Klicke unten links auf den Wegnamen oder wechsle mit **Q / E**. Der Stern markiert deine Auswahl, anfangs den Hauptweg. Jeder Trupp bleibt in allen Wellen auf seinem Weg. Ein Wechsel gilt nur für neue Käufe. Helden nehmen immer den Hauptweg. Ein Klick auf die Minikarte bewegt die Kamera.
 
-Auf umkämpften **Seitenbrücken** rücken Nahkämpfer nebeneinander vor, wenn genug Platz ist.
+Auf umkämpften **Seitenbrücken** rücken Nahkämpfer nebeneinander vor, wenn genug Platz ist. Blockiert ein Verbündeter die Kurve zum gegnerischen Burghof, können Truppen kurz zurückweichen und innen vorbeiziehen.
 
 ## Die erste Welle
 
-Du startest mit **120 Gold** und erhältst **2 Gold pro Sekunde**. Drücke zum Einstieg zweimal **1**. Je nach Draft kaufst du zwei Frontkämpfer für zusammen 60 Gold oder zwei Schützen für zusammen 90 Gold. Die erste Welle zieht nach **12 Sekunden** los, danach alle **25 Sekunden**.
+Du startest mit **120 Gold** und erhältst **2 Gold pro Sekunde**. Die erste Welle zieht nach **12 Sekunden** los, danach alle **25 Sekunden**.
+
+- Für einen einfachen Start drücke zweimal **1**. Je nach Draft kaufst du zwei Frontkämpfer für zusammen 60 Gold oder zwei Schützen für zusammen 90 Gold.
+- Hast du **Mondklinge und Schildkröte** im Shop, kannst du gleich die [Wacht](#partnerboni) nutzen. Kaufe zuerst die Mondklinge für 30 Gold. Nach zehn Spielsekunden hast du die 110 Gold für die Schildkröte. Kaufe sie noch vor dem Abmarsch auf demselben Weg.
+
+Deine Truppen tragen **Blau und Mint**, die deines Gegners **Korallrot**. Das gilt für beide Völker.
 
 - **A** öffnet den Armeeplaner. Stelle Nahkämpfer nach vorn und Fernkämpfer dahinter. Ein Klick wählt eine Einheit aus. Halte die linke Maustaste gedrückt und ziehe das Porträt auf ein anderes Feld **desselben Wegs**. Ist das Zielfeld belegt, tauschen beide Plätze. Mit **Esc** brichst du das Ziehen ab. Die Aufstellung gilt ab der nächsten Welle.
 - Auf **13 Reihen × 5 Spalten** hast du **20 Truppenplätze für alle Wege zusammen**. Jeder belegte Platz schickt pro Welle einen Kämpfer los.
@@ -123,12 +170,14 @@ In der **Schmiede** erhöht jede Stufe **Angriff** den Schaden um **35 % des Gru
 
 ### Fähigkeiten lernen
 
+Ausbildungen schalten Fähigkeiten frei. Angriff und maximale TP verbesserst du in der Schmiede. Bei erfolgreichen Käufen und neu erlernten Fähigkeiten leuchten das passende Symbol und die betroffenen Kämpfer auf.
+
 Ein **Stern am Shopporträt** zeigt die nächste Ausbildung für einen Trupp in deiner Armee. Zeige auf das Porträt, um Name, Preis und Wirkung zu sehen. Bei einem bronzefarbenen Stern fehlt noch Gold. Leuchtet er hell, kaufst du die angezeigte Ausbildung mit **Rechtsklick**, **Umschalt + 1–9** oder am Gamepad mit **X**. Verwende die Ziffer am Porträt.
 
 Im **Armeeplaner** kannst du die Ausbildung selbst wählen. Drücke auf der Tastatur **A**, klicke auf eine Einheit und bestätige die gewünschte Fähigkeit mit **Lernen**. Du zahlst für jede Ausbildung nur einmal pro Partie. Sie gilt sofort auf allen Wegen und für künftige Wellen.
 
 - Eine **Spezialisierung** gilt für genau diesen Truppentyp. Ab Haupthaus II kannst du für **85 Gold** allen deinen Mondklingen **Mondreflex** beibringen. Nach einem Block trifft die Klinge damit ihr Ziel und bis zu zwei Gegner dahinter.
-- Eine **Klassenausbildung** gilt für alle passenden Truppentypen, auch bei gemischten Völkern. Die zweite setzt die erste voraus. Drachen und Riesen haben jeweils eine eigene Klassenausbildung ohne Vorstufe.
+- Eine **Klassenausbildung** gilt für alle passenden Truppentypen, auch bei gemischten Völkern. Mit **Doppelschuss** schießen deine Bogenschützen einen zweiten Pfeil auf einen weiteren Gegner für **100 % Angriffsschaden**. Die zweite Klassenausbildung setzt die erste voraus. Drachen und Riesen haben jeweils eine eigene Klassenausbildung ohne Vorstufe.
 
 Über den Gegnern erkennst du **Brand, Verlangsamung und Schwäche** an eigenen Symbolen. Die kurze Leiste zeigt die verbleibende Zeit. Halte den Mauszeiger über eine betroffene Einheit, um die Wirkung nachzulesen.
 
@@ -141,7 +190,7 @@ Wähle im Armeeplaner den **Glutrufer II**. Der nächste Klassenzauber steht üb
 
 **Tipp zum Shop** · Solange dein Haupthaus noch auf Stufe II ist, bietet der Stern nach Meteor zunächst **Kometenschweif** an. Du kannst direkt auf Stufe III ausbauen und dann **Feuerfeld** lernen.
 
-Hast du auch ein **Sturmorakel**, lernt es mit denselben Käufen zuerst **Doppelblitz**, dann **Gabelblitz**. Du bezahlst für beide Magier zusammen.
+Hast du auch ein **Sturmorakel**, lernt es mit denselben Käufen zuerst **Doppelblitz**, dann **Gabelblitz**. Du bezahlst für beide Magier zusammen. Der Gabelblitz trifft bis zu vier weitere Gegner für je **90 % Angriffsschaden**.
 
 ## Helden
 
